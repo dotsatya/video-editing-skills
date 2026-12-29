@@ -2,34 +2,32 @@
 
 Portable **AI Video Editing, Motion Graphics, 3D & Code-to-Video** setup for **Antigravity** (and compatible AI coding agents like Claude Code, Codex, and Cursor).
 
-Contains your always-on `video-creation-skills` rule, bundled creator/cinematography skills (`edit`, `script-and-audio`, `motion-frames-explainer`, `rea-video`, `shot-director`, `still-to-film`), upstream skill manifests (`HyperFrames`, `Watch`, `Three.js`, `GSAP`, `Motion`, `Playwright`), `video-use` setup, MCP server configs, and global CLI/GPU tool lists.
-
 > **Scope:** Strictly **video editing, motion graphics, 3D video, and audio/transcription** tools only. Frontend web design skills live separately in [`frontend-design-skills`](https://github.com/dotsatya/frontend-design-skills).
 
 ---
 
-## Option A — Paste to Your AI Agent (Easiest for Friends)
+## Quick Start
 
-Copy this repo URL and paste the prompt below directly into Antigravity (or your coding agent):
+### Option A — Paste to Your AI Agent (Easiest)
+
+Paste this prompt directly into Antigravity (or your coding agent):
 
 ```text
 Clone https://github.com/dotsatya/video-editing-skills.git into a temporary or scratch folder, follow INSTALL_PROMPT.md, and install all video rules, skills, video-use, and MCP servers globally on my machine. Then tell me which Antigravity Marketplace plugins and CLI tools to install.
 ```
 
----
-
-## Option B — One-Command Install
+### Option B — One-Command Install
 
 Requires **Git** and **Node.js (v18+)**.
 
-### Windows (PowerShell)
+**Windows (PowerShell):**
 ```powershell
 git clone https://github.com/dotsatya/video-editing-skills.git
 cd video-editing-skills
 .\scripts\install.ps1
 ```
 
-### macOS / Linux (Bash)
+**macOS / Linux (Bash):**
 ```bash
 git clone https://github.com/dotsatya/video-editing-skills.git
 cd video-editing-skills
@@ -37,27 +35,123 @@ chmod +x scripts/install.sh
 ./scripts/install.sh
 ```
 
-*(Pass `--install-cli-tools` / `-InstallCliTools` to also install `@hyperframes/cli`, `@remotion/cli`, and `remotion` globally via `npm`.)*
+*(Pass `-InstallCliTools` on Windows or `--install-cli-tools` on macOS/Linux to also install `@hyperframes/cli`, `@remotion/cli`, and `remotion` globally via `npm`.)*
 
 ---
 
-## What Is Included
+## What Is Included vs. Installed After Setup
 
-| Category | Items | Source / Location |
-| --- | --- | --- |
-| **Always-On Rule** | `video-creation-skills.md` | `rules/video-creation-skills.md` → `~/.gemini/config/rules/` |
-| **Bundled Local Skills** | `edit`, `script-and-audio`, `motion-frames-explainer`, `rea-video`, `shot-director`, `still-to-film` | `skills/` (copied to `~/.gemini/config/skills/` & `~/.agents/skills/`) |
-| **HyperFrames Suite** | `hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `reverse-any-video`, `style-sampling`, `remotion-to-hyperframes`, `figma`, `slideshow` | `heygen-com/hyperframes` + `hyperframes` MCP |
-| **Video-Use + Manim** | `video-use` + bundled `manim-video` | `https://github.com/browser-use/video-use.git` → `~/Developer/video-use` |
-| **Watch** | `watch` (URL/local video frames + transcript inspection) | `bradautomates/claude-video` |
-| **3D & Motion Skills** | `threejs-*` (13 skills), `animate`, `choreograph`, `motion-framer`, `gsap-*` (8 skills), `webapp-testing` | `manifests/skills.json` |
-| **Gemini Video API Plugin** | `gemini-omni-flash-api`, `gemini-api-cli`, `gemini-api-dev` | `antigravity-plugins-official/plugin/gemini-api` (`manifests/plugins.json`) |
-| **MCP Servers** | `hyperframes` (core) + optional `flow` (`GTAI-1/flow-mcp`), `craze` (`craze.ai/mcp#connect`) | `manifests/mcp-servers.json` & `manifests/mcp-servers.optional.json` |
-| **Global CLI & GPU Tools** | `ffmpeg`, `@hyperframes/cli`, `@remotion/cli`, `yt-dlp`, `moviepy`, CUDA PyTorch, `whisper` / `faster-whisper` / `whisperx` / `whisper-cpp`, `demucs`, `kokoro-onnx`, `rea-video[ocr]`, `scenedetect`, `auto-editor`, `rembg`, Alight Motion ref | `manifests/cli-tools.json` |
+| Badge | Meaning |
+| :--- | :--- |
+| **Included in Repo** | Stored directly inside this repository (`rules/`, `skills/`) and copied to `~/.gemini/` + `~/.agents/skills/` |
+| **Auto-Installed** | Cloned or downloaded automatically when you run `install.ps1` / `install.sh` (from `manifests/`) |
+| **Optional / Manual** | Requires your own API key, local repo build, GPU/Python install, or Antigravity Marketplace click |
 
 ---
 
-## Repository Layout
+## 1. Always-On Global Rule *(Included in Repo → Auto-Loaded)*
+
+Loads automatically on **every video/motion prompt** so plain requests (e.g. *"edit this video"*, *"make a SaaS explainer"*, *"recreate this reel"*) automatically combine all installed skills and CLI tools:
+
+1. **`rules/video-creation-skills.md`** (`trigger: always_on`) — Routes across motion direction, reference video reverse-engineering, conversational FFmpeg editing, HyperFrames/Remotion rendering, Gemini video generation, 3D/WebGL, and installed GPU/audio utilities.
+
+---
+
+## 2. Bundled Creator & Cinematography Skills *(Included in Repo → Copied Globally)*
+
+| # | Skill | Files | Purpose |
+| :--- | :--- | :--- | :--- |
+| 1 | `skills/edit` | `SKILL.md` | Code-driven YouTube & reel editing from voiceover + assets (HyperFrames) |
+| 2 | `skills/script-and-audio` | `SKILL.md` | Beat scripts, word-level timing prep, pause tightening, and loudness checks |
+| 3 | `skills/motion-frames-explainer` | 4 files | SaaS UI motion explainers, transitions, 3D/depth layering, and reusable video systems |
+| 4 | `skills/rea-video` | 14 files | Reverse-engineer any reference video shot-by-shot (filmed, AI, 3D, 2D, code), OCR & remake plan |
+| 5 | `skills/shot-director` | 9 files | Camera movement, framing, storyboards, shot lists, and AI video cinematography |
+| 6 | `skills/still-to-film` | 29 files | Animate still images with 2.5D depth-parallax, beat-grid animatics, and film grading |
+
+---
+
+## 3. Video, Animation & 3D Skills *(Auto-Installed via `manifests/skills.json`)*
+
+1. **HyperFrames Suite (`hyperframes`, `hyperframes-cli`, `hyperframes-registry`, `media-use`, `reverse-any-video`, `style-sampling`, `remotion-to-hyperframes`, `figma`, `slideshow`)** — *Auto-Installed*
+   - **Use:** HTML/GSAP-to-MP4 video editor, ~450 ready-made registry blocks, media/audio mixing, and video recreation
+   - **GitHub:** https://github.com/heygen-com/hyperframes
+2. **Video-Use + Manim (`video-use` + bundled `manim-video`)** — *Auto-Cloned to `~/Developer/video-use` & Linked*
+   - **Use:** Conversational FFmpeg/PIL video editor (transcript-driven cuts, color grading, overlays, subtitles, Manim math animations)
+   - **GitHub:** https://github.com/browser-use/video-use
+3. **Watch (`watch`)** — *Auto-Installed*
+   - **Use:** Download/inspect reference videos (URL or local path) with extracted frames and transcripts
+   - **GitHub:** https://github.com/bradautomates/claude-video
+4. **Three.js & React Three Fiber (`threejs-fundamentals`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-animation`, `threejs-shaders`, `threejs-postprocessing`, `threejs-textures`, `threejs-loaders`, `threejs-interaction`, `threejs-performance`, `threejs-asset-pipeline`, `threejs-react-three-fiber`)** — *Auto-Installed*
+   - **Use:** 3D WebGL/WebGPU scenes, shaders, particles, and post-processing inside video compositions
+   - **GitHub:** https://github.com/CloudAI-X/threejs-skills
+5. **Web Motion & Choreography (`animate`, `choreograph`, `motion-framer`, `gsap-core`, `gsap-react`, `gsap-frameworks`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap-utils`, `gsap-performance`)** — *Auto-Installed*
+   - **Use:** Timing, easing, GSAP timelines, and Framer Motion choreography for HTML/React video compositions
+   - **GitHub:** https://github.com/emilkowalski/skills · https://github.com/freshtechbro/claudedesignskills · https://github.com/greensock/gsap-skills
+6. **Playwright Preview & QA (`webapp-testing`)** — *Auto-Installed*
+   - **Use:** Visual frame/UI inspection and browser log debugging for HTML/React video renders
+   - **GitHub:** https://github.com/anthropics/skills
+
+---
+
+## 4. Video Editing MCP Servers
+
+### Auto-Configured (`manifests/mcp-servers.json`)
+Merged automatically into `~/.gemini/antigravity/mcp_config.json` (with `.bak` backup):
+
+1. **HyperFrames Remote MCP (`hyperframes`)**
+   - **Config:** `https://mcp.heygen.com/mcp/hyperframes/` *(requires OAuth/auth sign-in if used remotely)*
+   - **Use:** Remote HyperFrames video generation and project workflows
+
+### Optional MCP Templates (`manifests/mcp-servers.optional.json`)
+Require local build or account auth — copy desired entries into `~/.gemini/antigravity/mcp_config.json`:
+
+2. **Flow MCP (`flow`)**
+   - **Config:** `node <HOME>/flow-mcp/dist/index.js`
+   - **GitHub:** https://github.com/GTAI-1/flow-mcp
+3. **Craze MCP (`craze`)**
+   - **URL / Docs:** https://www.craze.ai/mcp · https://www.craze.ai/mcp#connect
+
+---
+
+## 5. AI Video Generation Plugins *(Antigravity Marketplace — `manifests/plugins.json`)*
+
+1. **Gemini API (`antigravity-plugins-official/plugin/gemini-api`)**
+   - **Included Skills:** `gemini-omni-flash-api` (Gemini Omni 1.2 Flash video generation/editing), `gemini-api-cli`, `gemini-api-dev`
+   - **Use:** Generative video editing, text-to-video, image/video-referenced transitions, TTS, and multimodal video analysis
+
+---
+
+## 6. Global CLI Tools, Python Libraries & GPU Runtime (`manifests/cli-tools.json`)
+
+*(Installed separately on your OS as needed; pass `--install-cli-tools` / `-InstallCliTools` to auto-install the npm CLIs.)*
+
+### Core Media & Code-to-Video Engines
+- **`ffmpeg` & `ffprobe`** (`Gyan.FFmpeg` via WinGet on Windows)
+- **`@hyperframes/cli`** (`npm i -g @hyperframes/cli`)
+- **`@remotion/cli` & `remotion`** (`npm i -g @remotion/cli remotion`)
+- **`yt-dlp`** (via `uv` — video/audio downloading)
+- **`moviepy`** (Python video compositing)
+
+### GPU & ML Runtime *(Optional NVIDIA CUDA)*
+- **CUDA PyTorch (`cu128`):** `torch`, `torchaudio`, `torchvision` (`https://download.pytorch.org/whl/cu128`) + `ctranslate2`
+
+### Speech, Transcription, Subtitles, TTS & Audio AI
+- **`openai-whisper`**, **`faster-whisper`**, **`whisperx`**, **`whisper-cpp`** (`%USERPROFILE%\Developer\tools\whisper-cpp\Release\whisper-cli.exe`)
+- **`demucs`** (AI vocal/BGM stem separation)
+- **`kokoro-onnx` + `soundfile`** (local neural TTS)
+- **`noisereduce`**, **`librosa`**, **`srt`**, **`pysubs2`**
+
+### Vision, Scene Detection & Automated Editing
+- **`rea-video[ocr]`** (shot/OCR analysis CLI)
+- **`scenedetect`** (PySceneDetect shot/scene splitting)
+- **`auto-editor`** (automatic silence/motion jump-cutting)
+- **`rembg[cpu,cli]`** (AI background removal)
+- **`video-use` Python deps:** `requests`, `librosa`, `matplotlib`, `pillow`, `numpy`
+- **Alight Motion Editor** *(reference workflow for XML/project export & motion recreation)*
+
+---
+
+## 7. Repository Layout & Maintainer Workflow
 
 ```text
 video-editing-skills/
@@ -85,9 +179,7 @@ video-editing-skills/
     └── sync-from-local.ps1            # Maintainer helper: sync local edits back to repo
 ```
 
----
-
-## Updating This Repository (Maintainer Workflow)
+Whenever you update your local `~/.gemini/config/rules/video-creation-skills.md` or bundled video skills on Windows:
 
 ```powershell
 cd path\to\video-editing-skills

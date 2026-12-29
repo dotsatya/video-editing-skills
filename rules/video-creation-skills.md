@@ -1,0 +1,41 @@
+---
+trigger: always_on
+description: Always combine all installed global video, motion, 3D, HyperFrames, Remotion, and AI video editing skills & CLI tools when creating or editing videos.
+---
+
+# Video, Motion & 3D Creation Rule
+
+Whenever the user asks to create, plan, animate, edit, analyze, or render any video (motion graphics, SaaS explainers, 3D visuals, product demos, promos, reels, talking-head edits, or decks), automatically consult and combine all relevant global skills installed on this machine (`~/.gemini/config/skills/` and `~/.agents/skills/`):
+
+1. **Motion, Cinematic & Visual Design Direction:**
+   - Read `motion-frames-explainer` (`SKILL.md`, `references/video-library.md`, and `references/reusable-patterns.md`) to apply saved visual systems, transitions, UI frames, 3D/depth layering, and time-space choreography.
+   - Read `shot-director` for camera movement, framing, storyboards, shot lists, and cinematic direction; read `still-to-film` when animating still images with 2.5D depth-parallax, beat-grid animatics, or film-style grading/QA.
+   - Check `design-system` and `about-me` (if creator brand files exist or are needed) for consistent colors, typography, and voice.
+
+2. **Reference Video Analysis & Reverse-Engineering:**
+   - Use `watch` to inspect reference videos (URL or local path) and extract frames/transcripts.
+   - Use `rea-video` (and `reverse-any-video` / `style-sampling` when rebuilding in HyperFrames) to break down shots, overlays, audio/SFX timing, and replication steps.
+
+3. **Conversational / FFmpeg Video Editing, Script & Audio Prep:**
+   - Use `video-use` (with its helpers at `~/Developer/video-use/helpers/` and bundled `skills/manim-video/SKILL.md` for mathematical/diagrammatic animations) for conversational talking-head/montage/tutorial editing, transcript-driven cutting, grading, overlay compositing, and subtitle burning.
+   - Use `script-and-audio` and `edit` when starting from a topic, rough script, or creator voiceover (word-level timings, pause tightening, loudness normalization, and storyboarded code edits).
+
+4. **HyperFrames & Remotion Code-to-Video Production:**
+   - Read and follow `hyperframes`, `hyperframes-cli`, and `hyperframes-registry` (plus `references/types/3d.md` when 3D/generative visuals are involved). Reuse registry components before hand-building effects, transitions, charts, or overlays.
+   - Use `media-use` for music, SFX, voiceover, avatars, generated media, cutouts, and audio mixing.
+   - Use `figma`, `remotion-to-hyperframes`, or `slideshow` whenever the task calls for them; use global `remotion` (`@remotion/cli`) when React-based compositions are requested or fit the animation slot better.
+   - HyperFrames Remote MCP (`https://mcp.heygen.com/mcp/hyperframes/`) is configured in `~/.gemini/antigravity/mcp_config.json` (requires OAuth/auth sign-in if used remotely).
+
+5. **AI Video Generation & Multimodal APIs (`gemini-api` plugin):**
+   - Use `gemini-omni-flash-api` for generative video editing, text-to-video, image/video-referenced generation, transitions, and extensions (`gemini-omni-1.2-flash`), alongside `gemini-api-cli` and `gemini-api-dev` for media generation and multimodal video understanding.
+
+6. **3D, WebGL/WebGPU & Web Motion Skills:**
+   - Use the `threejs-*` skills (`threejs-fundamentals`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-animation`, `threejs-shaders`, `threejs-postprocessing`, `threejs-textures`, `threejs-loaders`, `threejs-interaction`, `threejs-performance`, `threejs-asset-pipeline`, `threejs-react-three-fiber`) whenever 3D scenes, shaders, particles, or post-processing are part of a video.
+   - Combine web motion skills (`animate`, `choreograph`, `motion-framer`, `gsap-*`) when building HTML/React-rendered video compositions.
+   - Check both `~/.gemini/config/skills/` and `~/.agents/skills/` for any other newly added video, 3D, or motion skills and incorporate all applicable capabilities together rather than relying on a single skill in isolation.
+
+7. **Global Video & AI Editing Utilities Already Installed on This PC (Do Not Reinstall Duplicates):**
+   - **Media, Download & Rendering:** `ffmpeg` & `ffprobe` (9.1 full build), `yt-dlp`, `hyperframes` (`@hyperframes/cli`), `remotion` (`@remotion/cli`), `moviepy` (Python).
+   - **GPU & ML Runtime:** CUDA-enabled PyTorch (`torch 2.11.0+cu128`, `torchaudio`, `torchvision`) & `ctranslate2` with CUDA active on `NVIDIA GeForce RTX 3050 Laptop GPU`.
+   - **Transcription, Subtitles, Voice & Audio AI:** `whisper` (`openai-whisper`), `faster-whisper` (CUDA-ready), `whisperx`, `whisper-cli` (`%USERPROFILE%\Developer\tools\whisper-cpp\Release\whisper-cli.exe`), `demucs` (AI vocal/BGM stem separation), `kokoro-onnx` + `soundfile` (local TTS fallback), `noisereduce`, `srt`, `pysubs2`.
+   - **Vision, Scene Detection & Automated Editing:** `rea-video` (with `[ocr]`), `scenedetect` (PySceneDetect shot boundary detection), `auto-editor` (automatic silence/motion jump-cut editing), `rembg` (AI background removal), plus `video-use` Python dependencies (`librosa`, `numpy`, `pillow`, `matplotlib`, `requests`).

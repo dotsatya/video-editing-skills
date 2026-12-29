@@ -1,0 +1,16 @@
+{
+  "note": "Optional video MCP servers that require local repo build or account setup. Add desired entries to ~/.gemini/antigravity/mcp_config.json.",
+  "mcpServers": {
+    "flow": {
+      "command": "node",
+      "args": [
+        "<HOME>/flow-mcp/dist/index.js"
+      ],
+      "repository": "https://github.com/GTAI-1/flow-mcp.git"
+    },
+    "craze": {
+      "url": "https://www.craze.ai/mcp",
+      "docs": "https://www.craze.ai/mcp#connect"
+    }
+  }
+}

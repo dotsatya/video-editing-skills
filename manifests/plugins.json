@@ -1,0 +1,16 @@
+{
+  "category": "video-editing",
+  "description": "Antigravity Marketplace plugins used alongside video-creation-skills.md",
+  "plugins": [
+    {
+      "name": "gemini-api",
+      "marketplaceId": "antigravity-plugins-official/plugin/gemini-api",
+      "skills": [
+        "gemini-omni-flash-api",
+        "gemini-api-cli",
+        "gemini-api-dev"
+      ],
+      "purpose": "Gemini Omni 1.2 Flash video generation/editing, multimodal video analysis, TTS, and media CLI"
+    }
+  ]
+}

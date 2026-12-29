@@ -1,0 +1,55 @@
+{
+  "category": "video-editing-cli-tools",
+  "npmGlobal": [
+    "@hyperframes/cli",
+    "@remotion/cli",
+    "remotion"
+  ],
+  "windowsWinget": [
+    "Gyan.FFmpeg"
+  ],
+  "pythonUvTools": [
+    "yt-dlp",
+    "openai-whisper",
+    "whisperx",
+    "demucs",
+    "rea-video[ocr]",
+    "scenedetect",
+    "auto-editor",
+    "rembg[cpu,cli]"
+  ],
+  "pythonLibraries": [
+    "moviepy",
+    "faster-whisper",
+    "kokoro-onnx",
+    "soundfile",
+    "noisereduce",
+    "librosa",
+    "srt",
+    "pysubs2",
+    "matplotlib",
+    "pillow",
+    "numpy",
+    "requests"
+  ],
+  "cudaOptional": {
+    "note": "Install CUDA PyTorch (cu128) on NVIDIA GPU machines for faster-whisper / whisperx / demucs acceleration",
+    "packages": [
+      "torch",
+      "torchaudio",
+      "torchvision"
+    ],
+    "indexUrl": "https://download.pytorch.org/whl/cu128"
+  },
+  "manualOrCompiledTools": [
+    {
+      "name": "whisper-cpp",
+      "defaultPath": "%USERPROFILE%\\Developer\\tools\\whisper-cpp\\Release\\whisper-cli.exe",
+      "purpose": "Fast local C++ Whisper transcription binary"
+    },
+    {
+      "name": "alight-motion",
+      "purpose": "Mobile/motion-graphics editor reference (XML/project export & motion recreation workflows)"
+    }
+  ]
+}

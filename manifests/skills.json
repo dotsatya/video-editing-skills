@@ -1,0 +1,102 @@
+{
+  "category": "video-editing",
+  "description": "Video editing, HyperFrames, Remotion, cinematography, 3D/motion, and AI video skills referenced by rules/video-creation-skills.md",
+  "localSkills": [
+    "edit",
+    "script-and-audio",
+    "motion-frames-explainer",
+    "rea-video",
+    "shot-director",
+    "still-to-film"
+  ],
+  "gitClonedSkills": [
+    {
+      "name": "video-use",
+      "repository": "https://github.com/browser-use/video-use.git",
+      "defaultDir": "~/Developer/video-use",
+      "bundledSubSkills": [
+        "manim-video"
+      ],
+      "purpose": "Conversational FFmpeg/PIL video editor (transcript cuts, grading, overlays, subtitles, Manim)"
+    }
+  ],
+  "upstreamPackages": [
+    {
+      "source": "heygen-com/hyperframes",
+      "category": "HyperFrames Suite (HTML/GSAP-to-MP4)",
+      "skills": [
+        "hyperframes",
+        "hyperframes-cli",
+        "hyperframes-registry",
+        "media-use",
+        "reverse-any-video",
+        "style-sampling",
+        "remotion-to-hyperframes",
+        "figma",
+        "slideshow"
+      ]
+    },
+    {
+      "source": "bradautomates/claude-video",
+      "category": "Video Inspection & Transcription",
+      "skills": [
+        "watch"
+      ]
+    },
+    {
+      "source": "CloudAI-X/threejs-skills",
+      "category": "3D WebGL/WebGPU & Shaders for Video",
+      "skills": [
+        "threejs-fundamentals",
+        "threejs-geometry",
+        "threejs-materials",
+        "threejs-lighting",
+        "threejs-animation",
+        "threejs-shaders",
+        "threejs-postprocessing",
+        "threejs-textures",
+        "threejs-loaders",
+        "threejs-interaction",
+        "threejs-performance",
+        "threejs-asset-pipeline",
+        "threejs-react-three-fiber"
+      ]
+    },
+    {
+      "source": "emilkowalski/skills",
+      "category": "Web Motion Choreography",
+      "skills": [
+        "animate",
+        "choreograph"
+      ]
+    },
+    {
+      "source": "freshtechbro/claudedesignskills",
+      "category": "Framer Motion for React Video Compositions",
+      "skills": [
+        "motion-framer"
+      ]
+    },
+    {
+      "source": "greensock/gsap-skills",
+      "category": "GSAP Timelines & ScrollTrigger",
+      "skills": [
+        "gsap-core",
+        "gsap-react",
+        "gsap-frameworks",
+        "gsap-timeline",
+        "gsap-scrolltrigger",
+        "gsap-plugins",
+        "gsap-utils",
+        "gsap-performance"
+      ]
+    },
+    {
+      "source": "anthropics/skills",
+      "category": "Browser Preview & QA",
+      "skills": [
+        "webapp-testing"
+      ]
+    }
+  ]
+}

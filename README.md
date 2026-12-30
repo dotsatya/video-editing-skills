@@ -61,7 +61,7 @@ chmod +x scripts/install.sh
 | **`higgsfield`, `perplexity`, `firecrawl`, `playwright`, `chrome-devtools`, `hyperframes` MCPs** | **Auto-Routed** | Plain words automatically pick the right MCP (AI video/B-roll, real-time research, URL scraping, browser/DevTools) |
 
 ### Contents
-[1. Always-On Global Rule](#1-always-on-global-rule-included-in-repo--auto-loaded) · [2. Bundled Skills](#2-bundled-creator--cinematography-skills-included-in-repo--copied-globally) · [3. Video, Animation & 3D Skills](#3-video-animation--3d-skills-auto-installed-via-manifestsskillsjson) · [4. MCP Servers](#4-video-editing-mcp-servers) · [5. AI Video Plugins](#5-ai-video-generation-plugins-antigravity-marketplace--manifestsskillsjson) · [6B. `/reanimate` & Audio/Visual Blueprints](#6b-reanimate--high-craft-video-motion-transitions) · [7. Repo Layout](#7-repository-layout--maintainer-workflow)
+[1. Always-On Global Rule](#1-always-on-global-rule-included-in-repo--auto-loaded) · [2. Bundled Skills](#2-bundled-creator--cinematography-skills-included-in-repo--copied-globally) · [3. Video, Animation & 3D Skills](#3-video-animation--3d-skills-auto-installed-via-manifestsskillsjson) · [4. MCP Servers](#4-video-editing-mcp-servers) · [5. AI Video Plugins](#5-ai-video-generation-plugins-antigravity-marketplace--manifestsskillsjson) · [6B. `/reanimate` & Audio/Visual Blueprints](#6b-reanimate--high-craft-video-motion-transitions) · [Keywords](#keywords) · [7. Repo Layout](#7-repository-layout--maintainer-workflow)
 
 ---
 
@@ -201,6 +201,57 @@ When you invoke `/reanimate` with a reference video, screen recording, GIF, Lott
 - **Motion Graphics & Kinetic Typography:** **Number odometer** (rolling KPI/metric counters), **Text decode** (tech/AI title-card glyph reveals), **Checkmark draw** (SVG `stroke-dashoffset` step completions), **Dark mode wipe** (circular/diagonal light-to-dark scene reveals), **Carousel depth** (3D perspective feature showcases), **Velocity tilt** (dynamic card/device motion).
 - **SaaS UI & Product Demo Beats:** **Search expand**, **Skeleton handoff**, **Tab pill glide**, **Toggle squash**, **Origin-aware menu**, **Button to progress**, **Toast stack**, **Avatar fan-out**, **Liquid heart**, **Delete collapse**.
 - **Natural Prompt Auto-Mapping:** Plain words like *"professional"*, *"luxury"*, *"cinematic"*, *"SaaS demo"*, *"tech/AI"*, or *"clone/recreate"* automatically select the right transitions, 3D/motion skills, or `/reanimate` workflow per scene.
+
+---
+
+## Keywords
+
+When you describe a video using normal, everyday words, the agent automatically selects the matching visual systems, UI transitions, camera/lighting rules, and audio/SFX blueprints below for each scene.
+
+### When You Say: *"Make it professional / SaaS demo / product walkthrough"*
+| Keyword | Description |
+| :--- | :--- |
+| **`motion-frames-explainer`** | Applies saved `01–13` SaaS visual systems, 3D/depth UI cards, safe zones, and frame-timed choreography. |
+| **Tab pill glide** | Slides an active pill smoothly across tabs during feature-switching demo beats. |
+| **Search expand** | Morphs a compact search icon/pill into a full prompt/search bar while typing. |
+| **Skeleton handoff** | Crossfades loading skeleton bars cleanly into populated UI cards without layout jump. |
+| **Origin-aware menu** | Opens dropdowns/popovers directly from the clicked button anchor (`transform-origin`). |
+| **Button to progress** | Morphs a clicked CTA button into a live loading/progress ring and completion state. |
+| **Checkmark draw** | Animates an SVG `stroke-dashoffset` checkmark stroke on completed workflow steps. |
+| **Toast stack** | Stacks notification cards with depth scaling and spring collapse during alert beats. |
+| **Toggle squash** | Adds a springy squash-and-stretch detent when toggling settings on screen. |
+| **Delete collapse** | Smoothly collapses removed list rows so remaining items glide into place. |
+
+### When You Say: *"Make it more premium / luxury / cinematic / brand film / 3D"*
+| Keyword | Description |
+| :--- | :--- |
+| **`shot-director`** | Enforces sealed camera moves (push, dolly, crane, orbit), scale references, and beat-grid pacing. |
+| **`threejs-*` & `still-to-film`** | Builds procedural 3D/WebGL scenes or 2.5D depth-parallax camera moves from still plates. |
+| **`45° Key + Warm Lamp + LED Rim`** | Applies 3-point studio lighting, shallow DoF, hook lean-in posture, and unobstructed mic placement. |
+| **Carousel depth** | Showcases feature/device slides with 3D perspective, scale, and blur depth falloff. |
+| **Velocity tilt** | Tilts device frames and UI cards dynamically with camera/motion velocity. |
+| **Dark mode wipe** | Reveals light-to-dark scene transitions via circular/diagonal `clip-path` wipes. |
+| **Avatar fan-out** | Fans stacked team/creator avatars outward in a staggered arc on social-proof beats. |
+| **Liquid heart** | Adds a fluid SVG/particle burst and elastic scale pop on reaction/like overlays. |
+
+### When You Say: *"Tech / AI / stats / KPI / explainer"*
+| Keyword | Description |
+| :--- | :--- |
+| **Number odometer** | Rolls vertical `tabular-nums` digits for live KPIs, star counters, pricing, and revenue reveals. |
+| **Text decode** | Scrambles characters glyph-by-glyph into tech/AI title cards and terminal labels. |
+| **HyperFrames / Remotion / Manim** | Renders code-driven motion graphics, SVG Bezier flows, and mathematical diagrams at `24–30 fps`. |
+| **Real-Human Voice & Micro-SFX** | Masters `155–185 WPM` voice (`85 Hz` HPF + presence EQ), `-14 to -18 dB` ducked music, and `4.8–6.0 onsets/s` frame-locked micro-SFX at `-11 to -18 LUFS`. |
+
+### When You Say: *"Clone / ditto copy / recreate / make it better"*
+| Keyword | Description |
+| :--- | :--- |
+| **`/reanimate` (`reanimate`)** | Extracts frames, analyzes timing/easing/layout/audio, and verifies frame-by-frame (`compare.ts`, `sheet.ts`, `easing.ts`). |
+| **`watch` + `rea-video` + `reverse-any-video`** | Breaks down shots, camera angles, lighting, OCR, and SFX to produce a **Ditto Copy** or an **Enhanced Remake** with your modifications. |
+
+### When You Say: *"Make a launch video from this project's code"* or *"`/brag`"*
+| Keyword | Description |
+| :--- | :--- |
+| **`/brag` (`brag`)** | **On-Demand Only:** Reads the current project's codebase directly and renders a short launch video via HyperFrames. |
 
 ---
 

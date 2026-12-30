@@ -90,6 +90,9 @@ Loads automatically on **every video/motion prompt** so plain requests (e.g. *"e
 6. **Playwright Preview & QA (`webapp-testing`)** — *Auto-Installed*
    - **Use:** Visual frame/UI inspection and browser log debugging for HTML/React video renders
    - **GitHub:** https://github.com/anthropics/skills
+7. **Reanimate (`reanimate`)** — *Auto-Installed*
+   - **Use:** Frame-by-frame reverse-engineering, analysis, ditto-copying, and enhanced recreation of reference videos, GIFs, Lotties, and web/3D animations (`/reanimate`) with Playwright & Bun verification
+   - **GitHub:** https://github.com/NiazMorshed2007/reanimate
 
 ---
 

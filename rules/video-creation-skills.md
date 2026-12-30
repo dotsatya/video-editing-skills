@@ -12,9 +12,12 @@ Whenever the user asks to create, plan, animate, edit, analyze, or render any vi
    - Read `shot-director` for camera movement, framing, storyboards, shot lists, and cinematic direction; read `still-to-film` when animating still images with 2.5D depth-parallax, beat-grid animatics, or film-style grading/QA.
    - Check `design-system` and `about-me` (if creator brand files exist or are needed) for consistent colors, typography, and voice.
 
-2. **Reference Video Analysis & Reverse-Engineering:**
+2. **Reference Video Analysis & Reverse-Engineering (`/reanimate` & Video Cloning):**
    - Use `watch` to inspect reference videos (URL or local path) and extract frames/transcripts.
    - Use `rea-video` (and `reverse-any-video` / `style-sampling` when rebuilding in HyperFrames) to break down shots, overlays, audio/SFX timing, and replication steps.
+   - Use `reanimate` whenever the user invokes `/reanimate` or provides a reference video/GIF/Lottie/URL to reverse-engineer and rebuild:
+     - **Ditto Copy (`pixel-faithful` / `motion-faithful`):** Extract frames, analyze timing, easing, layout, and transitions frame-by-frame, rebuild in code (`HyperFrames`, `Remotion`, `HTML/CSS`, `GSAP`, `Framer Motion`, `Three.js`), and run `compare.ts` / `sheet.ts` / `easing.ts` verification loops until the clone matches the reference.
+     - **Enhanced / Modified Remake (`mixed`):** Keep the reverse-engineered structure, pacing, and motion fidelity intact while applying requested modifications or visual/motion upgrades (better typography, smoother springs, custom branding, sharper 3D/shaders), verifying that core cloned beats still match.
 
 3. **Conversational / FFmpeg Video Editing, Script & Audio Prep:**
    - Use `video-use` (with its helpers at `~/Developer/video-use/helpers/` and bundled `skills/manim-video/SKILL.md` for mathematical/diagrammatic animations) for conversational talking-head/montage/tutorial editing, transcript-driven cutting, grading, overlay compositing, and subtitle burning.
@@ -39,3 +42,4 @@ Whenever the user asks to create, plan, animate, edit, analyze, or render any vi
    - **GPU & ML Runtime:** CUDA-enabled PyTorch (`torch 2.11.0+cu128`, `torchaudio`, `torchvision`) & `ctranslate2` with CUDA active on `NVIDIA GeForce RTX 3050 Laptop GPU`.
    - **Transcription, Subtitles, Voice & Audio AI:** `whisper` (`openai-whisper`), `faster-whisper` (CUDA-ready), `whisperx`, `whisper-cli` (`%USERPROFILE%\Developer\tools\whisper-cpp\Release\whisper-cli.exe`), `demucs` (AI vocal/BGM stem separation), `kokoro-onnx` + `soundfile` (local TTS fallback), `noisereduce`, `srt`, `pysubs2`.
    - **Vision, Scene Detection & Automated Editing:** `rea-video` (with `[ocr]`), `scenedetect` (PySceneDetect shot boundary detection), `auto-editor` (automatic silence/motion jump-cut editing), `rembg` (AI background removal), plus `video-use` Python dependencies (`librosa`, `numpy`, `pillow`, `matplotlib`, `requests`).
+   - **GitHub Backup Repository:** `https://github.com/dotsatya/video-editing-skills`

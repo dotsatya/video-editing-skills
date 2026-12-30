@@ -5,12 +5,14 @@ description: Always combine all installed global video, motion, 3D, HyperFrames,
 
 # Video, Motion & 3D Creation Rule
 
-Whenever the user asks to create, plan, animate, edit, analyze, or render any video (motion graphics, SaaS explainers, 3D visuals, product demos, promos, reels, talking-head edits, or decks), automatically consult and combine all relevant global skills installed on this machine (`~/.gemini/config/skills/` and `~/.agents/skills/`):
+Whenever the user asks to create, plan, animate, edit, analyze, or render **any video** (motion graphics, SaaS explainers, 3D visuals, product demos, promos, reels, talking-head edits, or decks), **ALWAYS apply every analyzed visual, motion, cinematography, and audio blueprint** alongside all relevant global skills installed on this machine (`~/.gemini/config/skills/` and `~/.agents/skills/`):
 
-1. **Motion, Cinematic & Visual Design Direction:**
-   - Read `motion-frames-explainer` (`SKILL.md`, `references/video-library.md` entries `01–13`, `references/reusable-patterns.md`, `references/cinematography-and-microdetails.md`, and `references/audio-music-sfx-and-voice.md`) to apply all saved visual systems, micro-UI animations, text/caption safe zones, behind-subject rotoscoped depth type, camera moves, 3-point/LED-tube lighting, facial expressions, transitions, real-human voice cadence/EQ, music ducking, frame-locked micro-SFX, and measured loudness/FPS targets.
-   - Read `shot-director` for camera movement, framing, storyboards, shot lists, and cinematic direction; read `still-to-film` when animating still images with 2.5D depth-parallax, beat-grid animatics, or film-style grading/QA.
-   - Check `design-system` and `about-me` (if creator brand files exist or are needed) for consistent colors, typography, and voice.
+1. **Mandatory Always-Applied Video Blueprints (`motion-frames-explainer` + `shot-director`):**
+   - **Always read and apply** `motion-frames-explainer` (`SKILL.md`, `references/video-library.md` entries `01–13`, `references/reusable-patterns.md`, `references/cinematography-and-microdetails.md`, and `references/audio-music-sfx-and-voice.md`) on **every** video build—never generate generic static slideshows, flat AI voiceovers, or unstyled cuts.
+   - **Visual & Motion Craft (Always Applied):** Select/mix matching design systems from `01–13` (surfaces, typography hierarchies, safe zones, 3D card/window perspective, kinetic text/captions, perpetual micro-drift, and zero dead frames).
+   - **Cinematography, Lighting & Expressions (Always Applied):** Apply `cinematography-and-microdetails.md` + `shot-director` rules (`45°` key + warm practical + LED-tube rim, hook lean-in posture, micro-expressions, unobstructed mic placement, rotoscoped behind-subject echo type, and film-burn/portal/wipe transitions).
+   - **Audio, Music, SFX & Real-Human Voice (Always Applied):** Apply `audio-music-sfx-and-voice.md` on every video (`155–185 WPM` conversational cadence with pre-punchline micro-pauses, `85 Hz` HPF + presence EQ, BPM-matched music ducked `-14 to -18 dB` under voice, frame-locked subtle micro-SFX at `4.8–6.0 onsets/s` with pitch variation, and `-11 to -18 LUFS` mastered output verified via `volumedetect`).
+   - Read `still-to-film` when animating still images with 2.5D depth-parallax, beat-grid animatics, or film-style grading/QA; check `design-system` and `about-me` (if creator brand files exist or are needed) for consistent brand colors, typography, and voice.
 
 2. **Reference Video Analysis & Reverse-Engineering (`/reanimate` & Video Cloning):**
    - Use `watch` to inspect reference videos (URL or local path) and extract frames/transcripts.

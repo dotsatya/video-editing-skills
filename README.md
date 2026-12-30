@@ -51,7 +51,7 @@ chmod +x scripts/install.sh
 
 ## 1. Always-On Global Rule *(Included in Repo → Auto-Loaded)*
 
-Loads automatically on **every video/motion prompt** so plain requests (e.g. *"edit this video"*, *"make a SaaS explainer"*, *"recreate this reel"*) automatically combine all installed skills and CLI tools:
+Loads automatically on **every video/motion prompt** so plain requests (e.g. *"edit this video"*, *"make a SaaS explainer"*, *"recreate this reel"*) **always apply** all analyzed design systems (`01–13`), cinematography/lighting/expression rules, real-human voice/music/SFX mastering blueprints, and installed CLI tools:
 
 1. **`rules/video-creation-skills.md`** (`trigger: always_on`) — Routes across motion direction, reference video reverse-engineering, conversational FFmpeg editing, HyperFrames/Remotion rendering, Gemini video generation, 3D/WebGL, and installed GPU/audio utilities.
 

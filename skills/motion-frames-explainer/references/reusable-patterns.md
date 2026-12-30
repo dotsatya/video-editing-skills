@@ -11,13 +11,21 @@ For full analyzed demo breakdowns and recipes, also check the [Reference Video L
 - **Badge / Orbiting Callout Frame**: Central UI preview (optionally frosted/dimmed under a kinetic headline) surrounded by orbiting feature pills, tilted margin chips, or edge-docked icon pills sliding in from viewport borders.
 - **Flow Connector / Agency Diagram Frame**: Staggered entity/profile cards linked by animated SVG Bezier paths (`stroke-dashoffset`) converging into a summary pill; can exit with rejection `✕` stamps + downward fade.
 - **Modal / Slide-Over Drawer Frame**: Dimmed full-screen UI scrim behind an elevated checklist modal or right-edge configuration drawer.
-- **Outro Frame**: Icon-to-wordmark reveal or clean centered brand domain on a calm, high-contrast fluted/gradient finish.
+- **Eclipse Morph / Iris Reveal Frame**: Glowing horizon dome flattening into a floating search bar whose submit action irises directly into full-bleed media output (`03`).
+- **Locked DAW Timeline Split Frame**: Top rounded viewport playing motion demo in exact sync with a 3D-tilted multi-track timeline + moving playhead below (`04`, `13`).
+- **Rotoscoped Dual-Depth Talking-Head Frame**: Layered `Background → Oversized Echo Display Word → Rotoscoped Speaker Silhouette → Foreground Kinetic Accent + Icons`, or `50/50` split PiP with speaker below and motion cutaways above (`07`, `13`).
+- **Dual-Polarity Wipe & Reactive Avatar Frame**: Stark light ↔ dark wipe sweeps anchored by a top segmented bar and a bottom cartoon avatar swapping facial expressions per beat (`11`).
+- **Split-Portrait Triangulation & Searchlight Frame**: Vertical-splitting portrait sandwiching a 3D centerpiece with geometric hairline tethers, followed by a dark overhead 360° volumetric spotlight sweep (`08`).
+- **Live Motion-Parameter Gauge Quartet**: Side-by-side glass cards showing real-time `cuts/sec` bars, `Aa` blur-in spec, SVG Bezier easing graph, and live waveform mood (`12`).
+- **Outro Frame**: Icon-to-wordmark reveal, 3D phone pull-back, or clean centered brand domain on a calm, high-contrast fluted/gradient finish.
 
 ## Transition & Motion Rules
 - Drive animation states from explicit frame numbers or audio timestamps rather than arbitrary CSS delays.
 - Use snappy spring curves (`back.out` / Framer springs) for UI cards, pills, badges, and stamp slams; use smooth cubic/sine eases for camera pans, zooms, SVG path draws, and scene transitions.
 - Keep each beat focused on one primary visual action so text and UI controls remain easy to read.
 - Reuse outer frames across live state changes (e.g., prompt-to-theme swaps or brand-logo swaps) instead of hard cutting the entire viewport.
+- Bridge live-action talking heads to crisp vector/UI cutaways with **orange-amber film-burn whip flashes** (`0.15–0.25s`), **torn-paper reveals**, **brief white inversion flashes (`0.4s`)**, or **screen-portal camera push-ins**.
+- Target empirical mastering specs: `24–30 fps` (`24 fps` cinematic flythroughs, `25/30 fps` talking-head & UI), mean loudness `-11 to -18 LUFS` (punchy talking-head `-11 to -14 LUFS`), zero dead static frames.
 
 ## Depth & 3D Accents
 - Create depth primarily through layered surfaces, fluted glass vertical ribs, drop shadows, subtle perspective tilts, and foreground/background scale separation.

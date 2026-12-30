@@ -8,7 +8,7 @@ description: Always combine all installed global video, motion, 3D, HyperFrames,
 Whenever the user asks to create, plan, animate, edit, analyze, or render any video (motion graphics, SaaS explainers, 3D visuals, product demos, promos, reels, talking-head edits, or decks), automatically consult and combine all relevant global skills installed on this machine (`~/.gemini/config/skills/` and `~/.agents/skills/`):
 
 1. **Motion, Cinematic & Visual Design Direction:**
-   - Read `motion-frames-explainer` (`SKILL.md`, `references/video-library.md`, and `references/reusable-patterns.md`) to apply saved visual systems, transitions, UI frames, 3D/depth layering, and time-space choreography.
+   - Read `motion-frames-explainer` (`SKILL.md`, `references/video-library.md` entries `01–13`, `references/reusable-patterns.md`, and `references/cinematography-and-microdetails.md`) to apply all saved visual systems, micro-UI animations, text/caption safe zones, behind-subject rotoscoped depth type, camera moves, 3-point/LED-tube lighting, facial expressions, transitions, and measured loudness/FPS targets.
    - Read `shot-director` for camera movement, framing, storyboards, shot lists, and cinematic direction; read `still-to-film` when animating still images with 2.5D depth-parallax, beat-grid animatics, or film-style grading/QA.
    - Check `design-system` and `about-me` (if creator brand files exist or are needed) for consistent colors, typography, and voice.
 

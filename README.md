@@ -63,7 +63,7 @@ Loads automatically on **every video/motion prompt** so plain requests (e.g. *"e
 | :--- | :--- | :--- | :--- |
 | 1 | `skills/edit` | `SKILL.md` | Code-driven YouTube & reel editing from voiceover + assets (HyperFrames) |
 | 2 | `skills/script-and-audio` | `SKILL.md` | Beat scripts, word-level timing prep, pause tightening, and loudness checks |
-| 3 | `skills/motion-frames-explainer` | 4 files | SaaS UI motion explainers, transitions, 3D/depth layering, and reusable video systems |
+| 3 | `skills/motion-frames-explainer` | 17 files | SaaS UI motion explainers, `01–13` reverse-engineered reference design systems, cinematography/lighting/expression micro-details, and HyperFrames/Remotion recipes |
 | 4 | `skills/rea-video` | 14 files | Reverse-engineer any reference video shot-by-shot (filmed, AI, 3D, 2D, code), OCR & remake plan |
 | 5 | `skills/shot-director` | 9 files | Camera movement, framing, storyboards, shot lists, and AI video cinematography |
 | 6 | `skills/still-to-film` | 29 files | Animate still images with 2.5D depth-parallax, beat-grid animatics, and film grading |
@@ -173,6 +173,11 @@ When you invoke `/reanimate` with a reference video, screen recording, GIF, Lott
 - **Enhanced / Modified Remake (`mixed`):** Preserves the reverse-engineered structure, pacing, and motion fidelity while applying your requested modifications or visual/motion upgrades (custom branding, sharper 3D/shaders, smoother springs).
 
 ### High-Craft Video Motion & UI Transitions *(Applied in HyperFrames, Remotion & SaaS Explainers)*
+- **Reference Design Systems (`skills/motion-frames-explainer/references/videos/01..13` + `cinematography-and-microdetails.md`):**
+  - `01–02`: Fluted Sage Glass Modular UI · Halftone Newspaper Collage
+  - `03–06`: Horizon Glow & Eclipse Morphs · Tilted 3D UI Cards & Locked DAW Sync · Dotted-Matrix Neon Growth Curve · Obsidian 3D Spatial Studio & Keycap Slams
+  - `07–10`: Split-Screen Before/After & Rotoscoped Depth Type · Editorial Halftone Split-Portrait & Searchlight · Pastel Scrapbook Scrubber · Obsidian Blueprint & Tabular Odometers
+  - `11–13`: Acid-Lime Dual-Polarity Wipes & Reactive Avatar · Iridescent Pastel Mesh & Live Parameter Gauges · Swiss Paper Essays, Solar Eclipse Chrome, 3D Screen-Portal Flythrough & Talking-Head Hybrid Cinematography (lighting, expressions, mic placement, film-burn whips, loudness targets)
 - **Motion Graphics & Kinetic Typography:** **Number odometer** (rolling KPI/metric counters), **Text decode** (tech/AI title-card glyph reveals), **Checkmark draw** (SVG `stroke-dashoffset` step completions), **Dark mode wipe** (circular/diagonal light-to-dark scene reveals), **Carousel depth** (3D perspective feature showcases), **Velocity tilt** (dynamic card/device motion).
 - **SaaS UI & Product Demo Beats:** **Search expand**, **Skeleton handoff**, **Tab pill glide**, **Toggle squash**, **Origin-aware menu**, **Button to progress**, **Toast stack**, **Avatar fan-out**, **Liquid heart**, **Delete collapse**.
 - **Natural Prompt Auto-Mapping:** Plain words like *"professional"*, *"luxury"*, *"cinematic"*, *"SaaS demo"*, *"tech/AI"*, or *"clone/recreate"* automatically select the right transitions, 3D/motion skills, or `/reanimate` workflow per scene.

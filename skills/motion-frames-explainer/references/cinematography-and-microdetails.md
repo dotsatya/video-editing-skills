@@ -1,6 +1,6 @@
 # Cinematography, Lighting, Facial Expressions & Micro-Detail Blueprint
 
-Use this guide alongside `video-library.md` and `shot-director` whenever recreating talking-head reels, hybrid motion explainers, or pure motion-graphics spots with `/reanimate` or building from scratch.
+Use this guide alongside `video-library.md`, `audio-music-sfx-and-voice.md`, and `shot-director` whenever recreating talking-head reels, hybrid motion explainers, or pure motion-graphics spots with `/reanimate` or building from scratch.
 
 ---
 

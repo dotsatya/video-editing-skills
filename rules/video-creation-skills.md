@@ -35,6 +35,9 @@ Whenever the user asks to create, plan, animate, edit, analyze, or render any vi
 6. **3D, WebGL/WebGPU & Web Motion Skills:**
    - Use the `threejs-*` skills (`threejs-fundamentals`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-animation`, `threejs-shaders`, `threejs-postprocessing`, `threejs-textures`, `threejs-loaders`, `threejs-interaction`, `threejs-performance`, `threejs-asset-pipeline`, `threejs-react-three-fiber`) whenever 3D scenes, shaders, particles, or post-processing are part of a video.
    - Combine web motion skills (`animate`, `choreograph`, `motion-framer`, `gsap-*`) when building HTML/React-rendered video compositions.
+   - Apply **High-Craft Video Motion & UI Transitions** in SaaS explainers, motion graphics, kinetic typography, and product demos (`HyperFrames` / `Remotion` / `motion-frames-explainer`):
+     - *Motion Graphics & Kinetic Type:* **Number odometer** (rolling KPI/metric counters), **Text decode** (tech/AI title-card glyph reveals), **Checkmark draw** (SVG `stroke-dashoffset` step completions), **Dark mode wipe** (circular/diagonal light-to-dark scene reveals), **Carousel depth** (3D perspective feature showcases), **Velocity tilt** (dynamic card/device motion).
+     - *SaaS UI & Product Demo Beats:* **Search expand**, **Skeleton handoff**, **Tab pill glide**, **Toggle squash**, **Origin-aware menu**, **Button to progress**, **Toast stack**, **Avatar fan-out**, **Liquid heart**, **Delete collapse**.
    - Check both `~/.gemini/config/skills/` and `~/.agents/skills/` for any other newly added video, 3D, or motion skills and incorporate all applicable capabilities together rather than relying on a single skill in isolation.
 
 7. **Global Video & AI Editing Utilities Already Installed on This PC (Do Not Reinstall Duplicates):**

@@ -154,6 +154,19 @@ Require local build or account auth — copy desired entries into `~/.gemini/ant
 
 ---
 
+## 6B. `/reanimate` & High-Craft Video Motion Transitions
+
+### `/reanimate` Video Reverse-Engineering Workflow
+When you invoke `/reanimate` with a reference video, screen recording, GIF, Lottie, or live URL, the agent combines `reanimate` + `watch` + `rea-video` + `reverse-any-video`:
+- **Ditto Copy (`pixel-faithful` / `motion-faithful`):** Extracts frames, analyzes timing, easing, layout, and transitions frame by frame, rebuilds in code (`HyperFrames`, `Remotion`, `HTML/CSS`, `GSAP`, `Framer Motion`, `Three.js`), and runs `compare.ts` / `sheet.ts` / `easing.ts` verification loops until the output matches the reference.
+- **Enhanced / Modified Remake (`mixed`):** Preserves the reverse-engineered structure, pacing, and motion fidelity while applying your requested modifications or visual/motion upgrades (custom branding, sharper 3D/shaders, smoother springs).
+
+### High-Craft Video Motion & UI Transitions *(Applied in HyperFrames, Remotion & SaaS Explainers)*
+- **Motion Graphics & Kinetic Typography:** **Number odometer** (rolling KPI/metric counters), **Text decode** (tech/AI title-card glyph reveals), **Checkmark draw** (SVG `stroke-dashoffset` step completions), **Dark mode wipe** (circular/diagonal light-to-dark scene reveals), **Carousel depth** (3D perspective feature showcases), **Velocity tilt** (dynamic card/device motion).
+- **SaaS UI & Product Demo Beats:** **Search expand**, **Skeleton handoff**, **Tab pill glide**, **Toggle squash**, **Origin-aware menu**, **Button to progress**, **Toast stack**, **Avatar fan-out**, **Liquid heart**, **Delete collapse**.
+
+---
+
 ## 7. Repository Layout & Maintainer Workflow
 
 ```text

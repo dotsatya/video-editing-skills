@@ -29,6 +29,7 @@ Whenever the user asks to create, plan, animate, edit, analyze, or render **any 
    - Read and follow `hyperframes`, `hyperframes-cli`, and `hyperframes-registry` (plus `references/types/3d.md` when 3D/generative visuals are involved). Reuse registry components before hand-building effects, transitions, charts, or overlays.
    - Use `media-use` for music, SFX, voiceover, avatars, generated media, cutouts, and audio mixing.
    - Use `figma`, `remotion-to-hyperframes`, or `slideshow` whenever the task calls for them; use global `remotion` (`@remotion/cli`) when React-based compositions are requested or fit the animation slot better.
+   - **Codebase-to-Launch-Video (`brag` — On-Demand Only):** Load `brag` (`/brag`) **only** when the user explicitly asks to analyze a project's codebase and turn it into a launch/promo/brag video (e.g., *"/brag"*, *"analyze the code of this project and make a video"*). Do not trigger `brag` unless requested.
    - HyperFrames Remote MCP (`https://mcp.heygen.com/mcp/hyperframes/`) is configured in `~/.gemini/antigravity/mcp_config.json` (requires OAuth/auth sign-in if used remotely).
 
 5. **AI Video Generation & Multimodal APIs (`gemini-api` plugin):**

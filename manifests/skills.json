@@ -104,6 +104,14 @@
       "skills": [
         "reanimate"
       ]
+    },
+    {
+      "source": "latent-spaces/brag",
+      "category": "Codebase-to-Launch-Video (/brag — On-Demand Only)",
+      "loadMode": "on-demand",
+      "skills": [
+        "brag"
+      ]
     }
   ]
 }

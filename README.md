@@ -49,6 +49,22 @@ chmod +x scripts/install.sh
 
 ---
 
+## At-a-Glance Guide: What Each Thing Does & When It Runs
+
+| Component | Trigger Mode | What It Does |
+| :--- | :--- | :--- |
+| **`rules/video-creation-skills.md`** | **Always-On** | Enforces all reverse-engineered `01–13` visual/motion systems, cinematography/lighting/expressions, real-human voice/music/SFX mastering, natural-word auto-mapping, and Always-On Perplexity research (+ fallback) |
+| **`motion-frames-explainer` (`01–13` + cinematography + audio)** | **Always Applied** | Provides 13 complete visual/motion design systems, talking-head lighting/expression rules, and `155–185 WPM` voice + ducked music + `4.8–6.0 onsets/s` micro-SFX blueprints |
+| **`hyperframes`, `video-use`, `shot-director`, `still-to-film`, `edit`, `script-and-audio`** | **Core Video Tools** | Code-to-MP4 rendering, conversational FFmpeg editing, 22 camera moves, 2.5D depth-parallax from stills, beat scripts & loudness QA |
+| **`watch`, `rea-video`, `reverse-any-video`, `reanimate`** | **Reference & Cloning** | Inspects reference videos/URLs, breaks down shots/audio/OCR, and runs `/reanimate` frame-by-frame ditto copies or enhanced remakes |
+| **`brag` (`latent-spaces/brag`)** | **On-Demand (User-Triggered)** | Runs **only** when you explicitly ask to analyze a project's codebase and generate a launch/brag video (`/brag`) |
+| **`higgsfield`, `perplexity`, `firecrawl`, `playwright`, `chrome-devtools`, `hyperframes` MCPs** | **Auto-Routed** | Plain words automatically pick the right MCP (AI video/B-roll, real-time research, URL scraping, browser/DevTools) |
+
+### Contents
+[1. Always-On Global Rule](#1-always-on-global-rule-included-in-repo--auto-loaded) · [2. Bundled Skills](#2-bundled-creator--cinematography-skills-included-in-repo--copied-globally) · [3. Video, Animation & 3D Skills](#3-video-animation--3d-skills-auto-installed-via-manifestsskillsjson) · [4. MCP Servers](#4-video-editing-mcp-servers) · [5. AI Video Plugins](#5-ai-video-generation-plugins-antigravity-marketplace--manifestsskillsjson) · [6B. `/reanimate` & Audio/Visual Blueprints](#6b-reanimate--high-craft-video-motion-transitions) · [7. Repo Layout](#7-repository-layout--maintainer-workflow)
+
+---
+
 ## 1. Always-On Global Rule *(Included in Repo → Auto-Loaded)*
 
 Loads automatically on **every video/motion prompt** so plain requests (e.g. *"edit this video"*, *"make a SaaS explainer"*, *"recreate this reel"*) **always apply** all analyzed design systems (`01–13`), cinematography/lighting/expression rules, real-human voice/music/SFX mastering blueprints, and installed CLI tools:
@@ -90,9 +106,12 @@ Loads automatically on **every video/motion prompt** so plain requests (e.g. *"e
 6. **Playwright Preview & QA (`webapp-testing`)** — *Auto-Installed*
    - **Use:** Visual frame/UI inspection and browser log debugging for HTML/React video renders
    - **GitHub:** https://github.com/anthropics/skills
-7. **Reanimate (`reanimate`)** — *Auto-Installed*
+7. **Reanimate (`reanimate`)** — *Auto-Installed (On-Demand)*
    - **Use:** Frame-by-frame reverse-engineering, analysis, ditto-copying, and enhanced recreation of reference videos, GIFs, Lotties, and web/3D animations (`/reanimate`) with Playwright & Bun verification
    - **GitHub:** https://github.com/NiazMorshed2007/reanimate
+8. **Brag (`brag`)** — *Auto-Installed (On-Demand Only — User-Triggered)*
+   - **Use:** Analyzes the current project's codebase and turns it into a short, shareable launch video via HyperFrames. **Triggered only when you explicitly ask** (e.g., `/brag` or *"make a video by analyzing this project's code"*).
+   - **GitHub:** https://github.com/latent-spaces/brag
 
 ---
 

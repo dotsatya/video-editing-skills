@@ -164,6 +164,7 @@ When you invoke `/reanimate` with a reference video, screen recording, GIF, Lott
 ### High-Craft Video Motion & UI Transitions *(Applied in HyperFrames, Remotion & SaaS Explainers)*
 - **Motion Graphics & Kinetic Typography:** **Number odometer** (rolling KPI/metric counters), **Text decode** (tech/AI title-card glyph reveals), **Checkmark draw** (SVG `stroke-dashoffset` step completions), **Dark mode wipe** (circular/diagonal light-to-dark scene reveals), **Carousel depth** (3D perspective feature showcases), **Velocity tilt** (dynamic card/device motion).
 - **SaaS UI & Product Demo Beats:** **Search expand**, **Skeleton handoff**, **Tab pill glide**, **Toggle squash**, **Origin-aware menu**, **Button to progress**, **Toast stack**, **Avatar fan-out**, **Liquid heart**, **Delete collapse**.
+- **Natural Prompt Auto-Mapping:** Plain words like *"professional"*, *"luxury"*, *"cinematic"*, *"SaaS demo"*, *"tech/AI"*, or *"clone/recreate"* automatically select the right transitions, 3D/motion skills, or `/reanimate` workflow per scene.
 
 ---
 

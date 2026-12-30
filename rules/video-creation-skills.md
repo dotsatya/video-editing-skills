@@ -38,6 +38,11 @@ Whenever the user asks to create, plan, animate, edit, analyze, or render any vi
    - Apply **High-Craft Video Motion & UI Transitions** in SaaS explainers, motion graphics, kinetic typography, and product demos (`HyperFrames` / `Remotion` / `motion-frames-explainer`):
      - *Motion Graphics & Kinetic Type:* **Number odometer** (rolling KPI/metric counters), **Text decode** (tech/AI title-card glyph reveals), **Checkmark draw** (SVG `stroke-dashoffset` step completions), **Dark mode wipe** (circular/diagonal light-to-dark scene reveals), **Carousel depth** (3D perspective feature showcases), **Velocity tilt** (dynamic card/device motion).
      - *SaaS UI & Product Demo Beats:* **Search expand**, **Skeleton handoff**, **Tab pill glide**, **Toggle squash**, **Origin-aware menu**, **Button to progress**, **Toast stack**, **Avatar fan-out**, **Liquid heart**, **Delete collapse**.
+   - **Natural Prompt → Video Craft Auto-Mapping:** When the user uses normal words (*"professional"*, *"luxury"*, *"cinematic"*, *"SaaS demo"*, *"tech/AI"*, *"stats/KPI"*, *"clone/recreate"*), automatically map them to the right video craft per scene without requiring technical terms:
+     - **"professional / SaaS demo / product walkthrough"** → `motion-frames-explainer` + `Tab pill glide`, `Search expand`, `Skeleton handoff`, `Origin-aware menu`, `Button to progress`, `Checkmark draw`, `Toast stack`
+     - **"luxury / cinematic / brand film / 3D"** → `shot-director` + `threejs-*` + `Carousel depth`, `Velocity tilt`, `Dark mode wipe`, `Avatar fan-out`, `still-to-film` depth-parallax
+     - **"tech / AI / metrics / explainer"** → `Number odometer` (KPIs/counters), `Text decode` (title cards), `HyperFrames` / `Remotion` / `manim-video`
+     - **"clone / ditto copy / recreate / make it better"** → `/reanimate` (`reanimate` + `watch` + `rea-video` + `reverse-any-video`) with frame-by-frame verification
    - Check both `~/.gemini/config/skills/` and `~/.agents/skills/` for any other newly added video, 3D, or motion skills and incorporate all applicable capabilities together rather than relying on a single skill in isolation.
 
 7. **Global Video & AI Editing Utilities Already Installed on This PC (Do Not Reinstall Duplicates):**

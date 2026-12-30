@@ -104,15 +104,24 @@ Merged automatically into `~/.gemini/antigravity/mcp_config.json` (with `.bak` b
 1. **HyperFrames Remote MCP (`hyperframes`)**
    - **Config:** `https://mcp.heygen.com/mcp/hyperframes/` *(requires OAuth/auth sign-in if used remotely)*
    - **Use:** Remote HyperFrames video generation and project workflows
+2. **Higgsfield MCP (`higgsfield`)**
+   - **Config:** `https://mcp.higgsfield.ai/mcp` *(OAuth sign-in)*
+   - **Use:** 30+ AI image and video generation models connected at once
+3. **Playwright MCP (`playwright`)** (`npx -y @playwright/mcp@latest`) & **Chrome DevTools MCP (`chrome-devtools`)** (`npx -y chrome-devtools-mcp@latest`)
+   - **Use:** Browser automation, live HTML/React video frame inspection, and open Chrome debugging
 
 ### Optional MCP Templates (`manifests/mcp-servers.optional.json`)
-Require local build or account auth — copy desired entries into `~/.gemini/antigravity/mcp_config.json`:
+Require local build, API key, or account auth — copy desired entries into `~/.gemini/antigravity/mcp_config.json`:
 
-2. **Flow MCP (`flow`)**
+4. **Flow MCP (`flow`)**
    - **Config:** `node <HOME>/flow-mcp/dist/index.js`
    - **GitHub:** https://github.com/GTAI-1/flow-mcp
-3. **Craze MCP (`craze`)**
+5. **Craze MCP (`craze`)**
    - **URL / Docs:** https://www.craze.ai/mcp · https://www.craze.ai/mcp#connect
+6. **Perplexity MCP (`perplexity`)** (`PERPLEXITY_API_KEY`) & **Firecrawl MCP (`firecrawl`)** (`FIRECRAWL_API_KEY`)
+   - **Use:** Real-time web research and instant clean website content extraction for explainer scripts/assets
+
+> **Automatic MCP Routing:** You never need to remember MCP names. Saying *"analyze/take content/data from this website [url]"* automatically uses **Firecrawl MCP**; *"search/research in real time"* uses **Perplexity MCP**; *"generate AI video/images"* uses **Higgsfield MCP**; and browser/DevTools tasks use **Playwright** / **Chrome DevTools MCP**.
 
 ---
 

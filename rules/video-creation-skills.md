@@ -43,6 +43,11 @@ Whenever the user asks to create, plan, animate, edit, analyze, or render any vi
      - **"luxury / cinematic / brand film / 3D"** → `shot-director` + `threejs-*` + `Carousel depth`, `Velocity tilt`, `Dark mode wipe`, `Avatar fan-out`, `still-to-film` depth-parallax
      - **"tech / AI / metrics / explainer"** → `Number odometer` (KPIs/counters), `Text decode` (title cards), `HyperFrames` / `Remotion` / `manim-video`
      - **"clone / ditto copy / recreate / make it better"** → `/reanimate` (`reanimate` + `watch` + `rea-video` + `reverse-any-video`) with frame-by-frame verification
+   - **Automatic Intent → MCP & Tool Routing (Zero Jargon Required):** Never ask the user to name an MCP server or tool. Automatically select the right MCP per task/scene:
+     - *"Generate AI video/B-roll/images"* / *"Create 30+ model shots"* → **Higgsfield MCP (`higgsfield`)** (alongside `flow` / `gemini-omni-flash-api` when appropriate).
+     - *"Analyze/pull content/data from this website [link/name]"* (e.g., for product explainer scripts/assets) → **Firecrawl MCP (`firecrawl`)**.
+     - *"Search real-time info/trends/facts for this video"* → **Perplexity MCP (`perplexity`)**.
+     - *"Test/record/automate browser UI"* or *"Inspect my open Chrome tab"* → **Playwright MCP (`playwright`)** / **Chrome DevTools MCP (`chrome-devtools`)**.
    - Check both `~/.gemini/config/skills/` and `~/.agents/skills/` for any other newly added video, 3D, or motion skills and incorporate all applicable capabilities together rather than relying on a single skill in isolation.
 
 7. **Global Video & AI Editing Utilities Already Installed on This PC (Do Not Reinstall Duplicates):**

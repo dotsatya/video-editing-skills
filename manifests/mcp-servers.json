@@ -2,6 +2,23 @@
   "mcpServers": {
     "hyperframes": {
       "serverUrl": "https://mcp.heygen.com/mcp/hyperframes/"
+    },
+    "higgsfield": {
+      "serverUrl": "https://mcp.higgsfield.ai/mcp"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest"
+      ]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ]
     }
   }
 }

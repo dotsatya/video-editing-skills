@@ -18,7 +18,7 @@ if (Test-Path $ruleSrc) {
   Write-Host "[synced] $ruleSrc -> $ruleDst (portable paths)"
 }
 
-foreach ($skill in @("video-editing","shorts-review-kit","edit","script-and-audio","motion-frames-explainer","rea-video","shot-director","still-to-film")) {
+foreach ($skill in @("video-editing","microblogs","shorts-review-kit","edit","script-and-audio","motion-frames-explainer","rea-video","shot-director","still-to-film")) {
   $srcDir = Join-Path $geminiRoot "config\skills\$skill"
   $dstDir = Join-Path $repoRoot "skills\$skill"
   if (Test-Path $srcDir) {

@@ -1,5 +1,7 @@
 # Audio, Music, SFX & Real-Human Voice Blueprint
 
+Read [14 · Ink and ivory](videos/14-ink-and-ivory.md) and [10 · Obsidian grid](videos/10-obsidian-blueprint-code-reel.md). The primary 14 sound is close narration with sparse action cues. The quieter grid variation 10 has a soft underlying beat. These profiles and explicit briefs take precedence over generic presets. Measure the final mix. A detected onset may be speech or percussion. Never treat the onset count as a quota for added sounds.
+
 Empirically reverse-engineered from 24 reference videos (SaaS explainers, motion graphics, 3D flythroughs, and talking-head hybrids) using `librosa` spectral/onset/BPM measurements and frame-locked audio listening.
 
 ---
@@ -24,7 +26,7 @@ Whether recording live human speech or directing/processing AI TTS (`edge-tts`, 
 
 ## 2. Music Bed Archetypes, BPM & Spectral Separation
 
-Never leave dead silence (`95–99.8%` active floor across top-performing reels). Match music genre and EQ profile to the visual style:
+For music-led projects match genre, level and frequency balance to the visual style. Leave intentional silence and voice-only passages intact.
 
 | Archetype | Tempo (BPM) | Spectral Profile | When to Use & Ducking Rule |
 | :--- | :--- | :--- | :--- |
@@ -37,9 +39,9 @@ Never leave dead silence (`95–99.8%` active floor across top-performing reels)
 
 ---
 
-## 3. Frame-Locked Micro-SFX Catalog (The `4.8–6.0 onsets/s` Secret)
+## 3. Optional frame-locked effects
 
-High-craft videos feel tactile because **every micro-animation carries a subtle, non-fatiguing sound (`-6 to -12 dB` below voice peak)**:
+Select sounds for visible actions that benefit from an audible cue. Leave routine typography quiet. Reduce or remove any effect that masks speech.
 
 ### A. UI, Cursor & Typography Micro-SFX
 - **Cursor Click / Pill Select:** Short crisp `1.2–2.2 kHz` mechanical mouse click (`15–30 ms` tail).

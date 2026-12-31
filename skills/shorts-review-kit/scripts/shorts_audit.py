@@ -17,8 +17,10 @@ CANDIDATE_SCRIPT_DIRS = [
     Path.home() / ".agents" / "skills" / "video-editing" / "scripts",
 ]
 for d in CANDIDATE_SCRIPT_DIRS:
-    if d.exists() and str(d) not in sys.path:
-        sys.path.insert(0, str(d))
+    if (d / "analyze_video.py").exists():
+        if str(d) not in sys.path:
+            sys.path.append(str(d))
+        break
 
 import analyze_video  # noqa: E402
 import video_review_core as core  # noqa: E402

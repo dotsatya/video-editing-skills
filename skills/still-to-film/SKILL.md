@@ -6,6 +6,10 @@ license: MIT
 
 # still-to-film
 
+Read [14 · Ink and ivory](../motion-frames-explainer/references/videos/14-ink-and-ivory.md) and [10 · Obsidian grid](../motion-frames-explainer/references/videos/10-obsidian-blueprint-code-reel.md). When an edit uses the premium primary look, adapt `14` to its typography and lighting. Use `10` only for a quiet technical inset or the requested second look. Protect the real depth and motion of the shot.
+
+When this workflow produces a finished video, the agent must [review the export itself](../video-editing/references/quality.txt) and enforce `python ../video-editing/scripts/score.py ... --require-pass ...` (or `score_review.py`). Show only a verified **PASS** with an unrounded overall score strictly above `9/10` (`9.01+`). Otherwise repair or complete verification, then recheck the entire export.
+
 Built while making **HOME**, a 2-minute vertical sci-fi short made from stills with an AI agent. A still that is
 only zoomed reads as a slideshow. This skill gives a single image a third dimension (estimated depth + a virtual
 camera with parallax and motion blur), puts motion inside the frame, and finishes the result like a film.

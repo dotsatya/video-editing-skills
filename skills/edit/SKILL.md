@@ -5,10 +5,14 @@ description: Edit a long YouTube video (or a reel) in code from the creator's vo
 
 # Edit a video
 
+Read [14 · Ink and ivory](../motion-frames-explainer/references/videos/14-ink-and-ivory.md) and [10 · Obsidian grid](../motion-frames-explainer/references/videos/10-obsidian-blueprint-code-reel.md). Use `14` as the primary premium treatment and `10` for the quieter dark interface version. The selected treatment takes priority over generic timing and screen defaults below. Keep speech intact and the active word readable through every mask.
+
+Use the shared [editorial direction](../video-editing/references/style.md) for every project. Plan a stable caption region, a slightly bold base (`600–700`) for `14` or a lighter weight (`300–400`) for `10`, selective *italic* or single-accent color emphasis, and timed cinematic entry, hold and exit for each phrase. Preserve exact wording. For video adaptations of posts use [Microblogs](../microblogs/SKILL.md). For reference-driven edits map shots and text separately with [the scene protocol](../video-editing/references/scenes.md).
+
 Engine: [HyperFrames](https://github.com/heygen-com/hyperframes) (HTML → MP4, run with `npx hyperframes`). The kit in `tools/edit_kit/` writes the HyperFrames project; you never hand-write the HTML. HyperFrames and its own skills are installed by the creator from the source ([github.com/heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)); this kit never installs them. If `npx hyperframes` or its skills are missing, stop and send the creator to that link. With earshot installed, use it to pick sound effects and check the final mix.
 
 ## Before anything
-1. **Design system check.** If `brand/design.json` doesn't exist, first look for a brand they already made elsewhere in the project (the "find a brand they already made" steps in the `design-system` skill). If one is found, import it and carry on with the edit; never ask them to do the grill again. Only if nothing is found, stop and suggest it before editing: *"You don't have a design system yet, so this edit would use the kit's neutral default look (off-white, black text, one blue accent). Want to build yours first? It takes about 10 minutes and every video after uses it."* Then:
+1. **Design system check.** If `brand/design.json` doesn't exist, first look for a brand they already made elsewhere in the project (the "find a brand they already made" steps in the `design-system` skill). If one is found, import it and carry on with the edit; never ask them to do the grill again. For a premium or technical reference edit with no brand file, apply the selected saved reference (`14` or `10`) as the project style and continue. Only for other projects with no guidance, suggest a design system before editing: *"You don't have a design system yet, so this edit would use the kit's neutral default look (off-white, black text, one blue accent). Want to build yours first? It takes about 10 minutes and every video after uses it."* Then:
    - **Yes** → run the `design-system` skill, then come back to the edit.
    - **No** → edit in the neutral default (`build.py` uses it automatically) and remind them once at the end that `build my design system` makes it theirs.
    With a design system, every colour and font comes from it.
@@ -25,16 +29,12 @@ Engine: [HyperFrames](https://github.com/heygen-com/hyperframes) (HTML → MP4, 
 6. Render: `cd videos/<name>/project && npx hyperframes check && npx hyperframes render . -o ../renders/<name>_v01.mp4`. Never overwrite a render: bump v02, v03.
 7. **Mandatory Post-Render Quality Gate (`> 9.00 / 10` — Before Showing User):**
    - Run scene detection (`ffmpeg -i <render.mp4> -vf "select='gt(scene,0.25)',showinfo" -f null -`) vs your planned cuts so no unplanned cuts slip in.
-   - Run `python ../video-editing/scripts/analyze_video.py videos/<name>/renders/<name>_v01.mp4 --out videos/<name>/qa --extract-cuts` (plus `--layout` if box coordinates were exported) and inspect `frame_0000.png`, **every** frame in `contact_sheet.jpg`, and every cut-edge frame (`±0.06s`) to catch OBS/pop-ups, taskbars, browser chrome, white flashes, or overlaps.
-   - Grab a frame on **every** boxed text, labeled diagram, and highlight/marker to verify exact pixel coordinates, zero overlaps, text fits centered in its box, mobile readability (`>= 28px` / legible at `360px`), and platform safe areas (`y <= 760` on 1080p YouTube; `9:16` safe margins for Reels/Shorts).
-   - Run `python tools/edit_kit/final_check.py videos/<name> videos/<name>/renders/<name>_v01.mp4` (re-transcribes the render: no sound may hide a word; prints loudness).
-   - Score all applicable parameters across all **10 Mandatory Categories** (`story_accuracy`, `character_consistency`, `anatomy_expressions`, `animation_motion`, `physics_realism`, `background_transitions`, `cinematography`, `visual_quality`, `typography_graphics`, `audio_quality`) via `score_review.py lock`. **Approve and deliver ONLY if overall score is strictly `> 9.00 / 10` (`9.01+`, `9.5`, `10.0`), zero critical errors, complete inspection, and `score_review.py verify` passes.** `9.00/10` or below, incomplete inspection, or any re-encode/edit after lock invalidates approval — fix, re-render (`v02`, `v03`), and repeat full inspection.
+   - Run `python ../video-editing/scripts/inspect_video.py videos/<name>/renders/<name>_v01.mp4 videos/<name>/review` (and optionally `analyze_video.py --extract-cuts` / `shorts_audit.py` for vertical Shorts) and inspect `frame_0000` plus frames `±0.06 s` at **every** cut and source-clip edge (not just a 1 fps contact sheet) to catch OBS/pop-ups, taskbars, browser chrome, or white frames.
+   - Grab a frame on **every** boxed text, labeled diagram, and highlight/marker to verify exact coordinates, zero overlaps, text fits centered in its box, mobile readability (`>= 2.6%` short side / legible at `360px`), and platform safe areas (`y <= 760` on 1080p YouTube; verify platform overlay for vertical Shorts).
+   - Run `python tools/edit_kit/final_check.py videos/<name> videos/<name>/renders/<name>_v01.mp4` (re-transcribes the render: no sound may hide a word; prints loudness). Fix and re-render.
+   - Apply the shared [frame review and /10 rubric](../video-editing/references/quality.txt) to the encoded result and run `python ../video-editing/scripts/score.py videos/<name>/review/review.json --require-pass videos/<name>/renders/<name>_v01.mp4`. Check every styled word visually, including the earliest and latest animation frames. Report actual coverage, timecoded repairs and unresolved issues. Review it yourself and show the video **only after PASS with an unrounded overall score strictly above `9/10` (`9.01+`) and `can_show_video=true`**. Keep any other render internal, fix or verify it, and repeat the complete review.
 
 ## Default rules (the creator can change any of them in brand/design.md)
-**Creative Direction, Typography & Captions**
-- Maintain a **professional, luxurious, neat, and clean** visual direction with consistent fonts, spacing, alignment, and 3-tier hierarchy.
-- Use **slightly bold typography (`600–700`) with selective *italic* emphasis** and **intentional single-accent keyword highlighting** (never rainbow clutter).
-- Use **cinematic caption entrance and exit animations** with deliberate non-linear easing (`power2/3` or springs), never abrupt unstyled snap cuts.
 **Pace and structure**
 - Something new on screen every 2-3 s. No dead time, no shot over ~4.5 s unless it's a screen recording that shows an action.
 - Show the first real result or payoff by ~0:15. Keep drawn explainer scenes short (under ~3 s) and hand over to real visuals or recordings.
@@ -47,7 +47,7 @@ Engine: [HyperFrames](https://github.com/heygen-com/hyperframes) (HTML → MP4, 
 **Layout and clean frames**
 - Nothing overlaps: no text, label, or icon may sit on top of or under another element (a node, line, card, cursor, or frame edge). Leave clear space around every label.
 - Text always fits its box, centered: every label, pill, button, and card holds its whole text with even padding. Size boxes from the text, never a fixed width that text can outgrow.
-- Keep text above the bottom 30% of the frame (`y <= 760` on 1920×1080) so the YouTube player bar never covers it.
+- For landscape YouTube edits keep text above the bottom 30% of the frame (`y <= 760` on 1920×1080) so the YouTube player bar never covers it. For vertical Shorts verify the actual platform overlay, including the right-side buttons, title and bottom bar.
 - Never show taskbars, OBS/Snipping Tool pop-ups, account choosers, emails, or bookmarks bars. Crop browser chrome off.
 
 **Screens**
@@ -58,7 +58,7 @@ Engine: [HyperFrames](https://github.com/heygen-com/hyperframes) (HTML → MP4, 
 - Mix framed and full screen: framed when an action must read, full screen for mood.
 
 **B-roll, GIFs, memes**
-- No text on b-roll: full-screen b-roll plays clean, with no captions, stamps or labels on top. If a line needs words on screen, give it its own shot.
+- Keep full-screen b-roll free of decorative overlays. Maintain required speech captions through b-roll, using an unobstructed position. Give separate titles their own shot when needed.
 - B-roll full screen unless the quality suffers. The same clip at most twice per video (another angle counts as new).
 - GIFs sit straight (no 3D tilt). Never stretch a short GIF to fill a slot: chain another one.
 - Captions under memes use the creator's words.

@@ -6,11 +6,17 @@ license: MIT
 
 # Shot Director
 
+Read [14 · Ink and ivory](../motion-frames-explainer/references/videos/14-ink-and-ivory.md) and [10 · Obsidian grid](../motion-frames-explainer/references/videos/10-obsidian-blueprint-code-reel.md). For primary `14` keep headings stable and move the demonstration panel; use a real change of viewpoint for a 3D reveal. For companion `10` keep the working plane frontal. Describe UI motion separately from lens or camera motion.
+
+When this workflow produces a finished video, the agent must [review the export itself](../video-editing/references/quality.txt) and verify via `python ../video-editing/scripts/score.py ... --require-pass ...` (or `score_review.py`). Show only a verified **PASS** with an unrounded overall score strictly above `9/10` (`9.01+`). Otherwise repair or complete verification, then recheck the entire export.
+
 An adjective makes the model guess. A camera instruction tells it what to do.
 
 This skill turns "make it cinematic" into shots a model, a renderer or a crew can execute: where the viewer stands, how the camera moves, where it stops, what never changes, and why the shot exists at all. It is tool-agnostic. Use it to write prompts for generative video, to plan a HyperFrames/Remotion/Blender film, or to give precise notes on a cut.
 
 ## Workflow
+
+Reserve negative space for the intended caption and track where eyes, hands, products and gestures move. At each cut record the visible expression, eyeline, action, environment, light direction and focal point. Compare those details with the rendered frames using [the shot and layer log](../video-editing/references/scenes.md).
 
 Work through these in order. Skip a step only when the brief already answers it.
 

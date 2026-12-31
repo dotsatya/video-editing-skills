@@ -53,9 +53,9 @@ chmod +x scripts/install.sh
 
 | Component | Trigger Mode | What It Does |
 | :--- | :--- | :--- |
-| **`rules/video-creation-skills.md`** | **Always-On** | Enforces the mandatory `> 9.00/10` frame-by-frame delivery gate, SHA-256 approval lock, 10 quality parameters, 12 creative/typography/safe-zone standards, `01–13` design systems, and Always-On Perplexity research (+ fallback) |
-| **`video-editing` + `shorts-review-kit`** | **Mandatory QA & Shorts Gate** | Frame-by-frame analyzer (`analyze_video.py`), 9:16 safe-zone visualizer (`shorts_audit.py`), independent critic prompt (`AI-video-review-prompt.txt`), strict `> 9.00/10` scorer & SHA-256 lock (`score_review.py`) |
-| **`motion-frames-explainer` (`01–13` + cinematography + audio)** | **Always Applied** | Provides 13 complete visual/motion design systems, talking-head lighting/expression rules, and `155–185 WPM` voice + ducked music + `4.8–6.0 onsets/s` micro-SFX blueprints |
+| **`rules/video-creation-skills.md`** | **Always-On** | Enforces the mandatory `> 9.00/10` frame-by-frame delivery gate, SHA-256 export verification, 10 quality parameters, primary `14 · Ink and ivory` & companion `10 · Obsidian grid` systems, and Always-On Perplexity research (+ fallback) |
+| **`video-editing` + `shorts-review-kit` + `microblogs`** | **Mandatory QA, Shorts & Post-to-Video** | Editorial direction (`style.md`), reference scene protocol (`scenes.md`), full rubric (`quality.txt` / `AI-video-review-prompt.txt`), frame scanners (`inspect_video.py`, `analyze_video.py`, `track_region.py`), strict `> 9.00/10` SHA-256 gates (`score.py`, `score_review.py`), `9:16` Shorts safe-zone audit (`shorts_audit.py`), and post-to-video adaptation (`microblogs`) |
+| **`motion-frames-explainer` (`01–14` + cinematography + audio)** | **Always Applied** | Provides 14 reverse-engineered visual/motion design systems (led by `14 · Ink and ivory` & `10 · Obsidian grid`), talking-head lighting/expression rules, and real-human voice/audio blueprints |
 | **`hyperframes`, `video-use`, `shot-director`, `still-to-film`, `edit`, `script-and-audio`** | **Core Video Tools** | Code-to-MP4 rendering, conversational FFmpeg editing, 22 camera moves, 2.5D depth-parallax from stills, beat scripts & loudness QA |
 | **`watch`, `rea-video`, `reverse-any-video`, `reanimate`** | **Reference & Cloning** | Inspects reference videos/URLs, breaks down shots/audio/OCR, and runs `/reanimate` frame-by-frame ditto copies or enhanced remakes |
 | **`brag` (`latent-spaces/brag`)** | **On-Demand (User-Triggered)** | Runs **only** when you explicitly ask to analyze a project's codebase and generate a launch/brag video (`/brag`) |
@@ -68,7 +68,7 @@ chmod +x scripts/install.sh
 
 ## 1. Always-On Global Rule *(Included in Repo → Auto-Loaded)*
 
-Loads automatically on **every video/motion prompt** so plain requests (e.g. *"edit this video"*, *"make a SaaS explainer"*, *"recreate this reel"*) **always apply** all analyzed design systems (`01–13`), cinematography/lighting/expression rules, real-human voice/music/SFX mastering blueprints, and installed CLI tools:
+Loads automatically on **every video/motion prompt** so plain requests (e.g. *"edit this video"*, *"make a SaaS explainer"*, *"recreate this reel"*) **always apply** the mandatory `> 9.00/10` self-review gate, primary/companion design systems (`01–14`), cinematography/lighting/expression rules, audio verification, and installed CLI tools:
 
 1. **`rules/video-creation-skills.md`** (`trigger: always_on`) — Routes across motion direction, reference video reverse-engineering, conversational FFmpeg editing, HyperFrames/Remotion rendering, Gemini video generation, 3D/WebGL, and installed GPU/audio utilities.
 
@@ -78,14 +78,15 @@ Loads automatically on **every video/motion prompt** so plain requests (e.g. *"e
 
 | # | Skill | Files | Purpose |
 | :--- | :--- | :--- | :--- |
-| 1 | `skills/video-editing` | 6 files | Unified video editing, 12 creative standards, AI review prompt, frame/audio analyzer, strict `> 9.00/10` scorer, SHA-256 lock, and 16 automated tests |
-| 2 | `skills/shorts-review-kit` | 2 files | Vertical `9:16` Shorts/Reels/TikTok/micro-video QA toolkit & HUD safe-zone overlay visualizer (`shorts_audit.py`) |
-| 3 | `skills/edit` | `SKILL.md` | Code-driven YouTube & reel editing from voiceover + assets (HyperFrames) with mandatory `> 9.00/10` QA |
-| 4 | `skills/script-and-audio` | `SKILL.md` | Beat scripts, keyword/italic emphasis prep, word-level timing, pause tightening, and loudness/sync checks |
-| 5 | `skills/motion-frames-explainer` | 18 files | SaaS UI motion explainers, `01–13` reverse-engineered reference design systems, cinematography/lighting/expression micro-details, and real-human audio/music/SFX blueprints |
-| 6 | `skills/rea-video` | 14 files | Reverse-engineer any reference video shot-by-shot (filmed, AI, 3D, 2D, code), coordinate/typography measurement, OCR & remake gate |
-| 7 | `skills/shot-director` | 9 files | Camera movement, framing, storyboards, shot lists, AI video cinematography & 10-parameter review |
-| 8 | `skills/still-to-film` | 29 files | Animate still images with 2.5D depth-parallax, beat-grid animatics, film grading & SHA-256 delivery lock |
+| 1 | `skills/video-editing` | 12 files | Unified video editing (`style.md`, `scenes.md`, `quality.txt`, `AI-video-review-prompt.txt`), `inspect_video.py`, `score.py --require-pass`, `track_region.py`, `analyze_video.py`, `score_review.py`, and automated tests |
+| 2 | `skills/microblogs` | `SKILL.md` | Adapt Microblogs, short scripts, and threads into vertical videos/reels preserving exact wording and `14`/`10` editorial craft |
+| 3 | `skills/shorts-review-kit` | 2 files | Vertical `9:16` Shorts/Reels/TikTok/micro-video QA toolkit & HUD safe-zone overlay visualizer (`shorts_audit.py`) |
+| 4 | `skills/edit` | `SKILL.md` | Code-driven YouTube & reel editing from voiceover + assets (HyperFrames) with `14`/`10` treatments & mandatory `> 9.00/10` QA |
+| 5 | `skills/script-and-audio` | `SKILL.md` | Beat scripts, keyword/italic emphasis prep, word-level timing, pause tightening, and loudness/sync checks |
+| 6 | `skills/motion-frames-explainer` | 19 files | SaaS UI motion explainers, `01–14` reverse-engineered reference design systems (`14 · Ink and ivory` primary, `10 · Obsidian grid` technical), cinematography/lighting micro-details, and audio blueprints |
+| 7 | `skills/rea-video` | 14 files | Reverse-engineer any reference video shot-by-shot (filmed, AI, 3D, 2D, code), `scenes.md` coordinate/typography mapping, OCR & remake gate |
+| 8 | `skills/shot-director` | 9 files | Camera movement, framing, storyboards, shot lists, AI video cinematography & 10-parameter review |
+| 9 | `skills/still-to-film` | 29 files | Animate still images with 2.5D depth-parallax, beat-grid animatics, film grading & SHA-256 delivery lock |
 
 ---
 
@@ -195,12 +196,12 @@ When you invoke `/reanimate` with a reference video, screen recording, GIF, Lott
 - **Enhanced / Modified Remake (`mixed`):** Preserves the reverse-engineered structure, pacing, and motion fidelity while applying your requested modifications or visual/motion upgrades (custom branding, sharper 3D/shaders, smoother springs).
 
 ### High-Craft Video Motion & UI Transitions *(Applied in HyperFrames, Remotion & SaaS Explainers)*
-- **Reference Design Systems (`skills/motion-frames-explainer/references/videos/01..13` + `cinematography-and-microdetails.md` + `audio-music-sfx-and-voice.md`):**
+- **Reference Design Systems (`skills/motion-frames-explainer/references/videos/01..14` + `cinematography-and-microdetails.md` + `audio-music-sfx-and-voice.md`):**
   - `01–02`: Fluted Sage Glass Modular UI · Halftone Newspaper Collage
   - `03–06`: Horizon Glow & Eclipse Morphs · Tilted 3D UI Cards & Locked DAW Sync · Dotted-Matrix Neon Growth Curve · Obsidian 3D Spatial Studio & Keycap Slams
-  - `07–10`: Split-Screen Before/After & Rotoscoped Depth Type · Editorial Halftone Split-Portrait & Searchlight · Pastel Scrapbook Scrubber · Obsidian Blueprint & Tabular Odometers
-  - `11–13`: Acid-Lime Dual-Polarity Wipes & Reactive Avatar · Iridescent Pastel Mesh & Live Parameter Gauges · Swiss Paper Essays, Solar Eclipse Chrome, 3D Screen-Portal Flythrough & Talking-Head Hybrid Cinematography (lighting, expressions, mic placement, film-burn whips, loudness targets)
-  - **Audio, Music, SFX & Real-Human Voice (`audio-music-sfx-and-voice.md`):** `155–185 WPM` conversational cadence & beat-gap pauses, `85 Hz` HPF + `2.4–3.5 kHz` presence EQ, 4 BPM-matched music bed archetypes ducked `-14 to -18 dB` under voice, and `4.8–6.0 onsets/s` frame-locked subtle micro-SFX (clicks, typing, pops, whooshes, ticks, risers/sub-drops) with anti-fatigue pitch jitter.
+  - `07–10`: Split-Screen Before/After & Rotoscoped Depth Type · Editorial Halftone Split-Portrait & Searchlight · Pastel Scrapbook Scrubber · **Obsidian Grid** (`#262528/#19181B`, mint `#3DC695`, violet `#AA93F4`, 230ms word overshoot builds, quiet beat)
+  - `11–14`: Acid-Lime Dual-Polarity Wipes & Reactive Avatar · Iridescent Pastel Mesh & Live Parameter Gauges · Swiss Paper Essays & Talking-Head Hybrid Cinematography · **Ink and Ivory (`14`, Primary Premium Reference)** (near-black `#0F0E11` + plum `#3C2530` + peach `#FC9266` / warm dotted paper `#F0ECE2`, semibold `600–700` + true serif italic, 267ms complementary keyword sweep, `#CAFE53` active pill, sparse action-linked audio)
+  - **Audio, Music, SFX & Real-Human Voice (`audio-music-sfx-and-voice.md`):** Natural conversational cadence, `85 Hz` HPF + `2.4–3.5 kHz` presence EQ, optional BPM-matched music ducked under voice (while respecting quiet `14`-style or silent briefs), and selective frame-locked micro-SFX verified via `volumedetect` / `ebur128`.
 - **Motion Graphics & Kinetic Typography:** **Number odometer** (rolling KPI/metric counters), **Text decode** (tech/AI title-card glyph reveals), **Checkmark draw** (SVG `stroke-dashoffset` step completions), **Dark mode wipe** (circular/diagonal light-to-dark scene reveals), **Carousel depth** (3D perspective feature showcases), **Velocity tilt** (dynamic card/device motion).
 - **SaaS UI & Product Demo Beats:** **Search expand**, **Skeleton handoff**, **Tab pill glide**, **Toggle squash**, **Origin-aware menu**, **Button to progress**, **Toast stack**, **Avatar fan-out**, **Liquid heart**, **Delete collapse**.
 - **Natural Prompt Auto-Mapping:** Plain words like *"professional"*, *"luxury"*, *"cinematic"*, *"SaaS demo"*, *"tech/AI"*, or *"clone/recreate"* automatically select the right transitions, 3D/motion skills, or `/reanimate` workflow per scene.
@@ -214,7 +215,7 @@ When you describe a video using normal, everyday words, the agent automatically 
 ### When You Say: *"Make it professional / SaaS demo / product walkthrough"*
 | Keyword | Description |
 | :--- | :--- |
-| **`motion-frames-explainer`** | Applies saved `01–13` SaaS visual systems, 3D/depth UI cards, safe zones, and frame-timed choreography. |
+| **`motion-frames-explainer`** | Applies saved `01–14` SaaS visual systems (led by `14 · Ink and ivory` & `10 · Obsidian grid`), 3D/depth UI cards, safe zones, and frame-timed choreography. |
 | **Tab pill glide** | Slides an active pill smoothly across tabs during feature-switching demo beats. |
 | **Search expand** | Morphs a compact search icon/pill into a full prompt/search bar while typing. |
 | **Skeleton handoff** | Crossfades loading skeleton bars cleanly into populated UI cards without layout jump. |
@@ -269,7 +270,8 @@ video-editing-skills/
 ├── rules/
 │   └── video-creation-skills.md       # Always-on global video rule
 ├── skills/                            # Bundled custom/local video skills
-│   ├── video-editing/                 # Core QA gate, AI review prompt, scripts & 16 tests
+│   ├── video-editing/                 # Core QA gate, style/scenes/quality, scripts & tests
+│   ├── microblogs/                    # Microblogs/posts/threads to vertical video adaptation
 │   ├── shorts-review-kit/             # 9:16 Shorts/Reels/TikTok safe-zone audit toolkit
 │   ├── edit/
 │   ├── script-and-audio/

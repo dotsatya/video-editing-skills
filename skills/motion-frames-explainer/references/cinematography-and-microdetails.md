@@ -1,5 +1,7 @@
 # Cinematography, Lighting, Facial Expressions & Micro-Detail Blueprint
 
+For the two saved premium looks read [14 · Ink and ivory](videos/14-ink-and-ivory.md) and [10 · Obsidian grid](videos/10-obsidian-blueprint-code-reel.md). Use 14 for the primary premium look and 10 for the technical variation. Their measured placements override generic caption bands. Verify the delivery overlay before finalizing. Distinguish foreground panel motion from camera movement.
+
 Use this guide alongside `video-library.md`, `audio-music-sfx-and-voice.md`, and `shot-director` whenever recreating talking-head reels, hybrid motion explainers, or pure motion-graphics spots with `/reanimate` or building from scratch.
 
 ---

@@ -46,7 +46,8 @@ Every created, edited, re-encoded, or remade video must pass an independent fram
 
 ## 4. Updated Rules, Skills, Prompts & Tooling
 
-- `rules/video-creation-skills.md` — Always-on rule enforcing the `> 9.00/10` gate, 10 parameters, 12 creative requirements, and SHA-256 lock
-- `skills/video-editing/` — Unified video editing & mandatory QA skill, `references/AI-video-review-prompt.txt`, `scripts/video_review_core.py`, `scripts/analyze_video.py`, `scripts/score_review.py`, and `scripts/tests/test_video_review.py` (16 automated tests)
+- `rules/video-creation-skills.md` — Always-on rule enforcing the `> 9.00/10` unrounded gate, 10 parameters, 12 creative requirements, primary `14 · Ink and ivory` & companion `10 · Obsidian grid`, and SHA-256 export verification
+- `skills/video-editing/` — Unified video editing & mandatory QA skill (`references/style.md`, `references/scenes.md`, `references/quality.txt`, `references/AI-video-review-prompt.txt`), inspection & scoring tools (`scripts/inspect_video.py`, `scripts/score.py`, `scripts/track_region.py`, `scripts/video_review_core.py`, `scripts/analyze_video.py`, `scripts/score_review.py`), and `scripts/tests/test_video_review.py`
+- `skills/microblogs/SKILL.md` — Dedicated post/thread/script-to-vertical-video adaptation skill aligned with `video-editing` and `14`/`10`
 - `skills/shorts-review-kit/` — Vertical `9:16` Shorts/Reels/TikTok/micro-video QA toolkit (`scripts/shorts_audit.py` + safe-zone overlay visualizer) + local `faceless-shorts/SKILL.md` integration
-- `skills/edit/SKILL.md`, `skills/motion-frames-explainer/`, `skills/rea-video/`, `skills/shot-director/`, `skills/script-and-audio/`, `skills/still-to-film/` — Updated with creative standards, exact safe-area/text measurement, and mandatory `> 9.00/10` self-review lock
+- `skills/edit/SKILL.md`, `skills/motion-frames-explainer/` (including `14-ink-and-ivory.md` and expanded `10-obsidian-blueprint-code-reel.md`), `skills/rea-video/`, `skills/shot-director/`, `skills/script-and-audio/`, `skills/still-to-film/` — Updated with primary/companion references, `style.md`/`scenes.md`/`quality.txt`, exact safe-area/text measurement, and mandatory `> 9.00/10` self-review lock

@@ -20,6 +20,7 @@ sys.path.insert(0, str(SCRIPTS_DIR))
 sys.path.insert(0, str(SHORTS_SCRIPTS_DIR))
 
 import analyze_video  # noqa: E402
+import score as codex_score  # noqa: E402
 import score_review  # noqa: E402
 import shorts_audit  # noqa: E402
 import video_review_core as core  # noqa: E402
@@ -385,6 +386,90 @@ class TestFrameAudioAndMeasurementAnalysis(unittest.TestCase):
             self.assertTrue((out_dir / "shorts_safezone_sheet.jpg").exists())
             self.assertEqual(audit["aspect_check"]["status"], "OK")
             self.assertIn("safe_zone_margins", audit)
+
+
+class TestCodexInspectScoreAndTrackRegion(unittest.TestCase):
+    def test_17_inspect_video_and_codex_score_strict_decimal_gate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            video = _generate_synthetic_video(tmp_dir / "codex_sample.mp4", duration=1.5)
+            rev_dir = tmp_dir / "review_out"
+            rc = subprocess.run(
+                [sys.executable, str(SCRIPTS_DIR / "inspect_video.py"), str(video), str(rev_dir)],
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(rc.returncode, 0, rc.stderr)
+            for fname in ("frames.csv", "shots.csv", "events.csv", "summary.json", "review.json", "sheet-001.jpg"):
+                self.assertTrue((rev_dir / fname).exists(), f"Missing {fname}")
+
+            rev_path = rev_dir / "review.json"
+            review = json.loads(rev_path.read_text(encoding="utf-8"))
+            total = review["total_frames"]
+            review["seen_ranges_inclusive"] = [[0, total - 1]]
+            review["normal_playback_verified"] = True
+            review["audio_or_silence_verified"] = True
+            review["required_checks_complete"] = True
+            for cat in codex_score.CHECKS:
+                review["categories"][cat] = {"score": 9.0, "reason": "Exact boundary check"}
+
+            # 9.00 must FAIL strictly
+            res_900 = codex_score.delivery_check(review, video)
+            self.assertEqual(res_900["verdict"], "FIX")
+            self.assertFalse(res_900["can_show_video"])
+
+            # 9.01 must PASS
+            review["categories"]["brief"] = {"score": 9.1, "reason": "Strict > 9.00 boundary"}
+            rev_path.write_text(json.dumps(review, indent=2), encoding="utf-8")
+            pass_run = subprocess.run(
+                [sys.executable, str(SCRIPTS_DIR / "score.py"), str(rev_path), "--require-pass", str(video)],
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(pass_run.returncode, 0, pass_run.stdout + pass_run.stderr)
+            payload = json.loads(pass_run.stdout)
+            self.assertTrue(payload["can_show_video"])
+            self.assertEqual(payload["verdict"], "PASS")
+
+            # Mutating video must invalidate approval
+            with video.open("ab") as fh:
+                fh.write(b"\x01")
+            fail_run = subprocess.run(
+                [sys.executable, str(SCRIPTS_DIR / "score.py"), str(rev_path), "--require-pass", str(video)],
+                capture_output=True,
+                text=True,
+            )
+            self.assertNotEqual(fail_run.returncode, 0)
+            self.assertFalse(json.loads(fail_run.stdout)["can_show_video"])
+
+    def test_18_track_region_measures_normalized_boxes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            video = _generate_synthetic_video(tmp_dir / "track_sample.mp4", duration=1.0)
+            csv_out = tmp_dir / "region.csv"
+            rc = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "track_region.py"),
+                    str(video),
+                    str(csv_out),
+                    "--box",
+                    "0.1",
+                    "0.15",
+                    "0.8",
+                    "0.5",
+                    "--threshold",
+                    "100",
+                    "--polarity",
+                    "light",
+                ],
+                capture_output=True,
+                text=True,
+            )
+            self.assertEqual(rc.returncode, 0, rc.stderr)
+            lines = csv_out.read_text(encoding="utf-8").splitlines()
+            self.assertGreater(len(lines), 5)
+            self.assertTrue(lines[0].startswith("frame,seconds,pixels,x,y,w,h,median_hex"))
 
 
 if __name__ == "__main__":

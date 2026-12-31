@@ -2,6 +2,12 @@
 
 For full analyzed demo breakdowns and recipes, also check the [Reference Video Library](video-library.md).
 
+## Two caption treatments
+
+Read [14 · Ink and ivory](videos/14-ink-and-ivory.md) and [10 · Obsidian grid](videos/10-obsidian-blueprint-code-reel.md). For primary 14, shape both lines once. Reveal a word through a baseline mask. For a bright fill on dark, clip an ink copy to the growing rectangle and clip the white copy to its complement. Sample the sweep at equal intervals over 267 ms using approximate widths of 1%, 4%, 14%, 34%, 66%, 86%, 96%, 99%, 100%. Reserve a readable hold.
+
+For companion 10 keep one box per word in a completed line. Try an opacity rise with a 96% → 107% → 100% scale over 230 ms. Brighten with the voice and reduce the previous word to legible gray. Keep a steady grid while state changes inside it. In either treatment use one primary motion per idea and retime to the new spoken onsets.
+
 ## Frame Archetypes
 - **Hook Frame**: Bold display statement over a soft vertical-stripe (fluted glass) or clean brand gradient with kinetic per-character scale/blur/fade entrance.
 - **Modular Card Fan-Out Frame**: Cards enter sequentially—first centered, then sliding outward as sibling cards rise or insert to form a balanced 2- or 3-column grid.

@@ -5,11 +5,17 @@ description: Write or tighten a YouTube script so it edits cleanly in code (shor
 
 # Script structure & audio cutting
 
+Read [14 · Ink and ivory](../motion-frames-explainer/references/videos/14-ink-and-ivory.md) and [10 · Obsidian grid](../motion-frames-explainer/references/videos/10-obsidian-blueprint-code-reel.md). For primary `14`, mark stressed words, breaths and selected UI sounds; leave ordinary captions quiet. For companion `10`, allow a quiet rhythmic bed when wanted. Align the mix by ear and measure the export. Never turn on-screen sound instructions into editing rules.
+
+When this workflow produces a finished video, the agent must [review the export itself](../video-editing/references/quality.txt) and verify via `python ../video-editing/scripts/score.py ... --require-pass ...` (or `score_review.py`). Show only a verified **PASS** with an unrounded overall score strictly above `9/10` (`9.01+`). Otherwise repair or complete verification, then recheck the entire export.
+
 Great edits start with an editable script and clean, tightly cut audio. Raw rambling voiceovers force the editor to guess visuals; clean beats and tight audio make every shot land on the word.
 
 ---
 
 ## Part 1 · Script structure (write for the edit)
+
+For [Microblogs](../microblogs/SKILL.md) and Shorts, scale the hook to the actual runtime. Mark each caption phrase, its exact words, optional emphasis and spoken cue. Check the full settled phrase has enough time on screen and stays clear of the action. Follow [caption direction](../video-editing/references/style.md).
 
 Read `brand/about_me/` first so the voice, audience, and examples match the creator.
 
@@ -59,9 +65,10 @@ What `tighten.py` does automatically:
 After `build.py` and `hyperframes render` (or final render):
 ```bash
 python tools/edit_kit/final_check.py videos/<name> videos/<name>/renders/<name>_v01.mp4
+python ../video-editing/scripts/inspect_video.py videos/<name>/renders/<name>_v01.mp4 videos/<name>/review
 python ../video-editing/scripts/analyze_video.py videos/<name>/renders/<name>_v01.mp4 --out videos/<name>/qa
 ```
 Confirm:
-- Every word is clearly heard (no SFX masking speech, music ducked `-14 to -18 dB` under voice).
-- Voice, music, SFX, lip/word sync, zero digital clipping (`peak <= -1.0 dBFS`), and loudness (`-11 to -18 LUFS`) pass all `Audio quality` and `Story and accuracy` checks.
-- Final render passes the mandatory **`> 9.00 / 10` 10-category gate and SHA-256 lock (`score_review.py lock` & `verify`)** before delivery. Any audio tweak invalidates previous approval and requires full re-verification.
+- Every word is clearly heard (no SFX masking speech, music ducked under voice when music is used, intentional silence preserved when intended).
+- Voice, music, SFX, lip/word sync, zero digital clipping (`peak <= -1.0 dBFS`), and measured loudness (`volumedetect` / `ebur128`) pass all `Audio quality` and `Story and accuracy` checks.
+- Final render passes the mandatory **`> 9.00 / 10` 10-category gate and SHA-256 verification (`score.py --require-pass` / `score_review.py`)** before delivery. Any audio tweak invalidates previous approval and requires full re-verification.

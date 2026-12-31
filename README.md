@@ -267,6 +267,7 @@ video-editing-skills/
 ├── README.md
 ├── INSTALL_PROMPT.md                  # Copy-paste instructions & checklist for AI agents
 ├── docs/
+│   ├── Archive-organization.md        # Complete archive map (public repo vs private local media/frames)
 │   ├── Measurement-methodology.md     # Exact column/unit specs for frame, color, motion & sound CSVs
 │   ├── Motion-graphics-analysis.md    # 44-beat, 1,524-frame study of Reference 15 (Ember iris)
 │   ├── Reference-analysis.md          # Complete 129-beat, 5,838-frame study across 15, 14 & 10

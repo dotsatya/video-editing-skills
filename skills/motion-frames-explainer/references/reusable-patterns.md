@@ -4,6 +4,10 @@ For full analyzed demo breakdowns and recipes, also check the [Reference Video L
 
 ## Two caption treatments
 
+For motion graphics use [15 · Ember iris](videos/15-ember-iris.md) first. Carry one focus point through the transition. Parent the black disc, rim and falloff to that point. Keep the text and pointer separate. Match a closing period or letter counter to the next opening. A first pass contracts from about 82% to 48%, 30% and 24% of picture width over 0, 67, 167 and 267 ms from the first sampled 82% state. Refit the curve for the new focal distance.
+
+Clip a warm vertical metallic ramp to the headline. Place the narrow dark band just below its middle. Reserve the bright glint for one stress. Pair it with fine italic connective words and small tracked mono controls. For a press, anchor the pointer by the tip, attach the ripple to the same local point and place the tick on feedback. Allow the group to return to a readable hold.
+
 Read [14 · Ink and ivory](videos/14-ink-and-ivory.md) and [10 · Obsidian grid](videos/10-obsidian-blueprint-code-reel.md). For primary 14, shape both lines once. Reveal a word through a baseline mask. For a bright fill on dark, clip an ink copy to the growing rectangle and clip the white copy to its complement. Sample the sweep at equal intervals over 267 ms using approximate widths of 1%, 4%, 14%, 34%, 66%, 86%, 96%, 99%, 100%. Reserve a readable hold.
 
 For companion 10 keep one box per word in a completed line. Try an opacity rise with a 96% → 107% → 100% scale over 230 ms. Brighten with the voice and reduce the previous word to legible gray. Keep a steady grid while state changes inside it. In either treatment use one primary motion per idea and retime to the new spoken onsets.

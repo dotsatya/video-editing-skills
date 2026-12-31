@@ -5,7 +5,9 @@ description: Edit a long YouTube video (or a reel) in code from the creator's vo
 
 # Edit a video
 
-Read [14 · Ink and ivory](../motion-frames-explainer/references/videos/14-ink-and-ivory.md) and [10 · Obsidian grid](../motion-frames-explainer/references/videos/10-obsidian-blueprint-code-reel.md). Use `14` as the primary premium treatment and `10` for the quieter dark interface version. The selected treatment takes priority over generic timing and screen defaults below. Keep speech intact and the active word readable through every mask.
+Use [15 · Ember iris](../motion-frames-explainer/references/videos/15-ember-iris.md) as the primary motion graphics reference for Adam, After Effects–style graphics, kinetic type and animated UI. Apply it to motion passages first unless the brief specifies a different treatment. Cut through an occluding disc, glyph or button. Verify the incoming anchor, settled caption contrast, card motion and sound alignment on both sides.
+
+For general editorial work and non-character AI videos, read [14 · Ink and ivory](../motion-frames-explainer/references/videos/14-ink-and-ivory.md) and [10 · Obsidian grid](../motion-frames-explainer/references/videos/10-obsidian-blueprint-code-reel.md). Use `14` as the all-time primary editorial treatment and `10` for the quieter dark interface version. The selected treatment takes priority over generic timing and screen defaults below. Keep speech intact and the active word readable through every mask.
 
 Use the shared [editorial direction](../video-editing/references/style.md) for every project. Plan a stable caption region, a slightly bold base (`600–700`) for `14` or a lighter weight (`300–400`) for `10`, selective *italic* or single-accent color emphasis, and timed cinematic entry, hold and exit for each phrase. Preserve exact wording. For video adaptations of posts use [Microblogs](../microblogs/SKILL.md). For reference-driven edits map shots and text separately with [the scene protocol](../video-editing/references/scenes.md).
 

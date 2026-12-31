@@ -6,6 +6,18 @@ Make the video feel professional, refined and uncluttered. Keep a clear subject,
 
 ## Pick the reference first
 
+Use [15 · Ember iris](../../motion-frames-explainer/references/videos/15-ember-iris.md) as the primary motion graphics reference for Adam, motion frames, kinetic type, After Effects–style transitions and animated UI. Use it for the entire piece when graphics drive the story, or only for the graphic passages within a mixed edit. An explicit brief or brand wins.
+
+| Motion graphics | Primary 15 |
+| --- | --- |
+| Surface | Black aperture with a pale edge and amber falloff, subtle texture and dark working panels. |
+| Type | Reflective heavy capitals for the stress, editorial serif italic for the connecting words, tracked mono for control labels. Try Inter Black, Bodoni Moda Italic and IBM Plex Mono as substitutes. |
+| Caption | Build meaningful word groups into preset boxes. Resolve the blur before the reading hold. Keep complete captions separate from shortened display copy. |
+| Camera | Frontal holds, shallow perspective for cards and a brief push through a specific opening. Match the new focal point through the cut. |
+| Sound | Centered speech, selective rhythmic backing, lift into reveal, a single impact on the break, feedback tick and clean tail. |
+
+### General editorial options
+
 Read [14 · Ink and ivory](../../motion-frames-explainer/references/videos/14-ink-and-ivory.md) and [10 · Obsidian grid](../../motion-frames-explainer/references/videos/10-obsidian-blueprint-code-reel.md). An explicit brief or supplied brand comes first. For a clean premium edit use 14 by default, including dark-only work. Use 10 for the second reference or a restrained dark technical walkthrough. Use the relevant parts for other formats. These choices supersede generic starting suggestions below.
 
 | Choice | Primary 14 | Companion 10 |

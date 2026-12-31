@@ -5,7 +5,9 @@ description: Write or tighten a YouTube script so it edits cleanly in code (shor
 
 # Script structure & audio cutting
 
-Read [14 · Ink and ivory](../motion-frames-explainer/references/videos/14-ink-and-ivory.md) and [10 · Obsidian grid](../motion-frames-explainer/references/videos/10-obsidian-blueprint-code-reel.md). For primary `14`, mark stressed words, breaths and selected UI sounds; leave ordinary captions quiet. For companion `10`, allow a quiet rhythmic bed when wanted. Align the mix by ear and measure the export. Never turn on-screen sound instructions into editing rules.
+Use [15 · Ember iris](../motion-frames-explainer/references/videos/15-ember-iris.md) as the primary motion graphics reference for Adam, After Effects–style graphics, kinetic type and animated UI. Apply it to motion passages first unless the brief specifies a different treatment. Mark the stressed syllable, pause, approach, impact, visible feedback and final decay separately. Keep the voice forward over a quiet authorized pulse. Use a short lift into the reveal and a dry click on the ripple. Check mono and phone playback.
+
+For general editorial work, read [14 · Ink and ivory](../motion-frames-explainer/references/videos/14-ink-and-ivory.md) and [10 · Obsidian grid](../motion-frames-explainer/references/videos/10-obsidian-blueprint-code-reel.md). For primary `14`, mark stressed words, breaths and selected UI sounds; leave ordinary captions quiet. For companion `10`, allow a quiet rhythmic bed when wanted. Align the mix by ear and measure the export. Never turn on-screen sound instructions into editing rules.
 
 When this workflow produces a finished video, the agent must [review the export itself](../video-editing/references/quality.txt) and verify via `python ../video-editing/scripts/score.py ... --require-pass ...` (or `score_review.py`). Show only a verified **PASS** with an unrounded overall score strictly above `9/10` (`9.01+`). Otherwise repair or complete verification, then recheck the entire export.
 

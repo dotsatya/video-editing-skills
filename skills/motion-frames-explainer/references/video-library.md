@@ -4,7 +4,7 @@ A growing catalog of pure visual design, motion choreography, transition, UI-fra
 
 > **Privacy & Longevity Rule:** Never record company names, product names, business/story context, video dimensions/aspect ratios, or source filenames/paths. Store only reusable visual, motion, UI, 3D, and time-space design patterns.
 
-Start with **14** for the primary premium look, including dark-only requests. Use **10** for the second look or a restrained technical walkthrough. Follow an explicit brief first.
+Use **15** as the primary motion graphics reference for motion frames, kinetic titles, transitions and animated interfaces. In general editorial work start with **14** for the primary premium look, including dark-only requests. Use **10** for the second look or a restrained technical walkthrough. Follow an explicit brief first.
 
 ## Index of Saved Motion References
 
@@ -24,6 +24,7 @@ Start with **14** for the primary premium look, including dark-only requests. Us
 | **12** | [Iridescent Pastel Mesh · Glass Bento · Live Parameter Gauges](videos/12-iridescent-mesh-glass-bento.md) | Drifting lavender/rose/sky/peach pastel mesh blur, midnight violet contrast (`#0D0A1A`), frosted glass (`blur(20px)`), indigo-to-orange gradient text | Stacked dark pill cascade, orbiting 3D brain ring + Bento check grid, drag-and-drop card sprouting `Cuts/Text/Motion/Music` pills, live **Cut-Pace bar meter + Kinetic Blur card + Bezier Easing graph + Audio Mood waveform**, `98%` radial style-match ring |
 | **13** | [Swiss Paper Essays · Solar Eclipse Chrome · 3D Flythroughs · Talking-Head Hybrid Reels](videos/13-swiss-grid-paper-studio-and-talking-head.md) | Swiss paper blueprint (`#ECECED`), pitch-black orange solar eclipse (`#FF6B00`), white cyclorama studio (`#EAEAE8`), cool key + warm lamp + LED tube talking-head lighting | Synced `3×3` mosaic, live IDE-to-preview updates, 3D hardcover book opening, overhead desk + synced DAW timeline, negative-space eclipse typography, 3D phone screen-portal map flythrough, torn-paper cathedral reveal, vector hourglass vortex, fintech odometer/boarding-pass/receipt cutaways, film-burn whip flashes, SVG stroke-draw logo triad |
 | **14** | [Ink and ivory · Primary premium reference](videos/14-ink-and-ivory.md) | #0F0E11, plum light, #FC9266 peach, #F0ECE2 paper and chapter colors | Spoken brightness, masked rises, 267 ms highlight sweep, anchored track, directional pushes, 3D insert and iris loop |
+| **15** | [Ember iris · Primary motion graphics](videos/15-ember-iris.md) | Black disc, amber rim, warm reflective caps, true italic, tracked mono, selective red | Targeted iris pushes, letter counters, sliced panels, shallow perspective, live playheads, connected nodes, pointer ripple, voice-led reveal and quiet end hold |
 
 See also: [Cinematography, Lighting, Facial Expressions & Micro-Detail Blueprint](cinematography-and-microdetails.md) and [Audio, Music, SFX & Real-Human Voice Blueprint](audio-music-sfx-and-voice.md) for talking-head blocking, lighting ratios, micro-expressions, safe zones, voice cadence, music ducking, micro-SFX palettes, and measured loudness/FPS targets.
 

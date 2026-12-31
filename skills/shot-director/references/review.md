@@ -35,3 +35,12 @@ Check the whole cut, not just each shot:
 - **Shots that change nothing.** A shot that doesn't change what the audience knows or feels is decoration. Cut it.
 - **Cuts off the beat** in a music-led piece, or a title that lands between downbeats.
 - **A first frame that can't be the cover.** Most platforms show frame 0 as the thumbnail. Opening on black, on an empty frame or on half-typed text wastes it.
+
+---
+
+## Mandatory 10-Category Gate (`> 9.00 / 10`) & Creative Checks
+
+Before delivering any generated or rendered video, inspect `frame_0000.png`, `contact_sheet.jpg`, and cut-edge frames (`analyze_video.py`), verify audio (`volumedetect` / `ebur128`), and score all applicable parameters across:
+1. Story & accuracy · 2. Character consistency · 3. Anatomy & expressions · 4. Animation & motion · 5. Physics & realism (gravity, contact, collisions, weight, reflections) · 6. Background & transitions · 7. Cinematography · 8. Visual quality (lighting, colors, shadows, sharpness, AI artifacts) · 9. Typography & graphics (slightly bold `600–700` + selective *italic* emphasis, intentional single-accent keyword highlights, animated caption enter/exit, exact pixel position & mobile safe zones) · 10. Audio quality.
+
+Emit timestamped fixes (`t=... -> exact fix`) for any defect. **Approve ONLY via `score_review.py lock` + `verify` when score is strictly `> 9.00 / 10` (`9.01+`), zero critical errors, and complete inspection passes.** `9.00/10` or below, or any post-review edit/re-encode, invalidates approval and requires full re-inspection.

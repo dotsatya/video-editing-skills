@@ -47,6 +47,15 @@ function ensureDir(dirPath) {
 
 function copyDirRecursive(src, dest) {
   if (DRY_RUN) return;
+  try {
+    if (fs.lstatSync(dest).isSymbolicLink()) {
+      try {
+        fs.unlinkSync(dest);
+      } catch {
+        fs.rmdirSync(dest);
+      }
+    }
+  } catch {}
   fs.cpSync(src, dest, { recursive: true, force: true });
 }
 

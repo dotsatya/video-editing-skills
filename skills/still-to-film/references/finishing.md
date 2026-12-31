@@ -53,3 +53,4 @@ Judge on a contact sheet with neighbouring shots side by side, not shot by shot.
   (`ffmpeg -i final.mp4 -af loudnorm=print_format=summary -f null -`), and say that a person still has to listen.
 - **Size.** Keep a copy under the platform's upload and preview limits; re-encode with a higher CRF rather than
   lowering the resolution.
+- **Mandatory Post-Render Gate (`> 9.00 / 10`) & SHA-256 Lock.** After finishing and encoding, run `python ../video-editing/scripts/analyze_video.py final.mp4 --out qa --extract-cuts`, inspect `frame_0000.png` and every frame on `contact_sheet.jpg`, verify mobile readability (`>= 28px` / `360px` legible) and safe zones (`4:5`, `9:16`, or `16:9`), score all 10 mandatory categories (`video-editing/references/AI-video-review-prompt.txt`), and lock with `score_review.py lock` & `verify`. Never ship `<= 9.00/10` or a re-encoded copy (like a smaller preview) without re-inspecting and locking that exact file.

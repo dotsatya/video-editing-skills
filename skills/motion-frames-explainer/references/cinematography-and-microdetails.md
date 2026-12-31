@@ -38,9 +38,9 @@ Use this guide alongside `video-library.md`, `audio-music-sfx-and-voice.md`, and
 | Layer | Placement (`9:16`) | Visual Treatment |
 | :--- | :--- | :--- |
 | **Top Progress / Step Breadcrumb** | `3–8%` Y | Segmented thin bars, pill badge (`01 OPEN \| 02 INSTALL`), or creator handle pill (`left/right`). |
-| **Primary Headline / Callout** | `10–22%` Y | Bold tight-tracking grotesque (`-0.025em`) mixed with italic editorial serif (`1.2–1.5x` accent); key words highlighted with animated **acid-lime/pastel pill wipes** (`scaleX: 0 → 1`) or **focal blur-in** (`blur(6px) → 0`). |
+| **Primary Headline / Callout** | `10–22%` Y | Slightly bold (`600–700`) tight-tracking grotesque (`-0.025em`) mixed with selective *italic* editorial serif (`1.2–1.5x` accent); intentional single-accent keyword highlights via **acid-lime/pastel pill wipes** (`scaleX: 0 → 1`) or **focal blur-in** (`blur(6px) → 0`). |
 | **Center Hero Stage** | `24–72%` Y | 3D tilted UI cards (`rotateY ±14°`), circular/eclipse morphs, Bento grids, odometers, or vector metaphors. |
-| **Word-Synced Captions** | `48–52%` Y (split seam) or `76–82%` Y (dark pill) | Single active spoken word highlighted via color (`crimson`, `lime`, `coral`), solid pill background, or **design-tool blue selection frame with corner handles**. |
+| **Word-Synced Captions** | `48–52%` Y (split seam) or `76–82%` Y (dark pill) | Cinematic entrance & exit animations (spring/cubic scale + slide/fade, never abrupt snaps). Single active spoken word highlighted via intentional accent color (`crimson`, `lime`, `coral`), solid pill background, or **design-tool blue selection frame with corner handles**; minimum `>= 28px` at `1080p` (`360px` legible). |
 | **Bottom Persistent Anchor** | `82–92%` Y | Reactive cartoon avatar (swapping facial expressions + popping micro-emojis per beat) OR 3D-tilted live multi-track DAW timeline scrubber synced to playhead. |
 
 ---

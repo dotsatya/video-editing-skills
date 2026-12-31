@@ -128,6 +128,11 @@ rea-video summary out/ref/breakdown.json      # 用并入后的结果写回复
 
 先跑 `rea-video remake out/ref`：能自动做的镜头先做掉（静图重建；代码渲染默认原片占位，加 `--code` 出快速草稿），其余原片占位，拼回原时间线，`remake/status.md` 逐镜写了还要做什么；拿到新镜头写进 `remake/mine.json` 再跑一次。细节见 `references/remake.md`；可用的工具和方式（capsule-cinema、ChatCut、写代码重做、自己动手）和各自的特点列在 `references/remake-tools.md`。在本工具里直接跑：AI 镜头走 capsule-cinema（会计费，先 `rea-video remake-run --dry-run` 并征得用户同意）；实拍给拍摄方案；舞蹈 / 动作镜头用 `rea-video drive out/ref` 出驱动视频（见 `references/remake.md`）；代码渲染建议交给 HTML 视频框架（如 HyperFrames）按 `video/rhythm.md` 的节奏和关键帧重做，`rea-video code-remake out/ref` 只出粒子 / 数据可视化这类画面的快速草稿；用户自己的素材用 `rea-video assemble` 拼回原时间线。代码渲染和用户自己的素材也可以在 ChatCut 里做。
 
+### 逐帧参考测绘与交付前 >9.00/10 质量门禁（Mandatory Remake Gate）
+
+1. **逐帧测绘原片：** 复刻前务必读取原片的逐帧尺寸、字体粗细/斜体（微粗 `600–700` + 局部斜体强调）、主强调色/关键词高亮、字幕出入场动效曲线、以及文字/图形精确坐标与移动端安全区边距，不要凭印象估算。
+2. **复刻成片强制复检（`> 9.00 / 10`）：** 任何通过 `rea-video remake` / `assemble` / `/reanimate` 产出的成片，在交付用户前必须通过 `video-editing` 流程：跑 `analyze_video.py` 逐帧抽查接触表与切点、核对 10 项质量参数（故事/角色/人体解剖/动效缓动/物理真实/背景转场/摄影构图/画质伪影/排版安全区/音频同步响度）并通过 `score_review.py lock` + `verify` 验证 SHA-256 文件一致。**仅当总分严格 `> 9.00 / 10`（如 `9.01+`、`9.5`、`10`）、无严重缺陷且完整检查通过时才可交付；`9.00/10` 及以下或改动视频后必须修复并重新完整复检。**
+
 ## 参考文件
 
 | 文件 | 什么时候看 |

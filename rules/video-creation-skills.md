@@ -5,7 +5,41 @@ description: Always combine all installed global video, motion, 3D, HyperFrames,
 
 # Video, Motion & 3D Creation Rule
 
-Whenever the user asks to create, plan, animate, edit, analyze, or render **any video** (motion graphics, SaaS explainers, 3D visuals, product demos, promos, reels, talking-head edits, or decks), **ALWAYS apply every analyzed visual, motion, cinematography, and audio blueprint** alongside all relevant global skills installed on this machine (`~/.gemini/config/skills/` and `~/.agents/skills/`):
+Whenever the user asks to create, plan, animate, edit, analyze, or render **any video** (motion graphics, SaaS explainers, 3D visuals, product demos, promos, reels, Shorts, talking-head edits, or decks), **ALWAYS apply the Mandatory Post-Render Quality Gate (`> 9.00/10`), Creative Standards, and every analyzed visual, motion, cinematography, and audio blueprint** alongside all relevant global skills installed on this machine (`~/.gemini/config/skills/` and `~/.agents/skills/`):
+
+0. **MANDATORY POST-RENDER QUALITY GATE (`> 9.00 / 10`), 10 PARAMETERS & CREATIVE STANDARDS (NON-NEGOTIABLE):**
+   - **Rule:** After creating, editing, or re-encoding **any** video, independently inspect the finished video **frame by frame** (`analyze_video.py` / `shorts_audit.py`), inspect `frame_0000.png`, `contact_sheet.jpg`, and cut-edge frames (`±0.06s`), measure audio (`volumedetect` / `ebur128`), evaluate all applicable parameters across the **10 Mandatory Categories** (via `video-editing/references/AI-video-review-prompt.txt`), and score out of 10 using `video-editing/scripts/score_review.py`.
+   - **Strict Delivery Decision Table (Supersedes any upstream skill advice against scoring):**
+     - `10 / 10` → **Approve** (lock SHA-256 & deliver exact reviewed file)
+     - `9.5 / 10` → **Approve** if all checks pass
+     - `9.01 / 10` → **Approve** if all checks pass
+     - `9.00 / 10` → **Fix and recheck** *(DO NOT deliver — must be strictly `> 9.00`)*
+     - `Below 9 / 10` → **Fix and recheck**
+     - `Incomplete inspection` → **Withhold delivery**
+     - `Any critical error` → **Withhold delivery**
+   - **Approval Integrity Lock (`SHA-256`):** Approval binds exclusively to the reviewed file's exact SHA-256 hash (`score_review.py lock` & `verify`). Any edit, transcode, compression, trim, audio tweak, or re-mux **invalidates** previous approval and forces a complete re-inspection on the new file. Time pressure or "looks good enough" never overrides this gate.
+   - **10 Mandatory Checking Parameters:**
+     1. **Story and accuracy** (script, hook, facts, pacing, requirements, ending)
+     2. **Character consistency** (face, identity, clothing, hair, product consistency)
+     3. **Anatomy and expressions** (hands, fingers, eyes, gestures, emotions, posture)
+     4. **Animation and motion** (keyframes, easing, movement, smoothness, timing)
+     5. **Physics and realism** (gravity, contact, collisions, weight, reflections)
+     6. **Background and transitions** (environment, continuity, flickering, cuts, transitions)
+     7. **Cinematography** (camera angles, framing, focus, depth, composition)
+     8. **Visual quality** (lighting, colors, shadows, sharpness, AI artifacts)
+     9. **Typography and graphics** (fonts, positioning, colors, captions, animation)
+     10. **Audio quality** (voice, music, sound effects, lip sync, synchronization)
+   - **12 Mandatory Creative & Measurement Requirements (Default Craft):**
+     - Professional, luxurious, neat, and clean visual direction.
+     - Slightly bold typography (`600–700`) with selective *italic* emphasis.
+     - Intentional keyword highlighting and disciplined single-accent color.
+     - Cinematic caption entrance and exit animations (no abrupt unstyled snaps).
+     - Consistent fonts (`document.fonts.check` verified), spacing, alignment, and 3-tier hierarchy.
+     - Premium motion graphics with deliberate non-linear easing (`power2/3`, springs).
+     - Cinematic lighting and realistic camera movement (`start -> end`, holds).
+     - Frame-by-frame reference analysis + exact text/graphics `(x, y, w, h)` position measurement.
+     - Mobile readability (`>= 2.6%` of short side / `>= 28px` at 1080p, crisp at 360px preview) and platform safe areas (`9:16` Shorts/Reels/TikTok, `16:9` YouTube `y <= 760`, `4:5` feed).
+     - Automatic defect identification & timestamped correction instructions + mandatory self-review (`video-editing` & `shorts-review-kit`) before delivery.
 
 1. **Mandatory Always-Applied Video Blueprints (`motion-frames-explainer` + `shot-director`):**
    - **Always read and apply** `motion-frames-explainer` (`SKILL.md`, `references/video-library.md` entries `01–13`, `references/reusable-patterns.md`, `references/cinematography-and-microdetails.md`, and `references/audio-music-sfx-and-voice.md`) on **every** video build—never generate generic static slideshows, flat AI voiceovers, or unstyled cuts.
@@ -21,7 +55,8 @@ Whenever the user asks to create, plan, animate, edit, analyze, or render **any 
      - **Ditto Copy (`pixel-faithful` / `motion-faithful`):** Extract frames, analyze timing, easing, layout, and transitions frame-by-frame, rebuild in code (`HyperFrames`, `Remotion`, `HTML/CSS`, `GSAP`, `Framer Motion`, `Three.js`), and run `compare.ts` / `sheet.ts` / `easing.ts` verification loops until the clone matches the reference.
      - **Enhanced / Modified Remake (`mixed`):** Keep the reverse-engineered structure, pacing, and motion fidelity intact while applying requested modifications or visual/motion upgrades (better typography, smoother springs, custom branding, sharper 3D/shaders), verifying that core cloned beats still match.
 
-3. **Conversational / FFmpeg Video Editing, Script & Audio Prep:**
+3. **Conversational / FFmpeg Video Editing, Shorts QA, Script & Audio Prep:**
+   - Use `video-editing` (unified editing & mandatory `> 9.00/10` frame-by-frame review gate, `AI-video-review-prompt.txt`, `analyze_video.py`, `score_review.py`) and `shorts-review-kit` (`shorts_audit.py` + `faceless-shorts` when building/auditing vertical `9:16` Shorts/Reels/TikToks).
    - Use `video-use` (with its helpers at `~/Developer/video-use/helpers/` and bundled `skills/manim-video/SKILL.md` for mathematical/diagrammatic animations) for conversational talking-head/montage/tutorial editing, transcript-driven cutting, grading, overlay compositing, and subtitle burning.
    - Use `script-and-audio` and `edit` when starting from a topic, rough script, or creator voiceover (word-level timings, pause tightening, loudness normalization, and storyboarded code edits).
 

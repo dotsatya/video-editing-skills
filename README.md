@@ -53,7 +53,8 @@ chmod +x scripts/install.sh
 
 | Component | Trigger Mode | What It Does |
 | :--- | :--- | :--- |
-| **`rules/video-creation-skills.md`** | **Always-On** | Enforces all reverse-engineered `01–13` visual/motion systems, cinematography/lighting/expressions, real-human voice/music/SFX mastering, natural-word auto-mapping, and Always-On Perplexity research (+ fallback) |
+| **`rules/video-creation-skills.md`** | **Always-On** | Enforces the mandatory `> 9.00/10` frame-by-frame delivery gate, SHA-256 approval lock, 10 quality parameters, 12 creative/typography/safe-zone standards, `01–13` design systems, and Always-On Perplexity research (+ fallback) |
+| **`video-editing` + `shorts-review-kit`** | **Mandatory QA & Shorts Gate** | Frame-by-frame analyzer (`analyze_video.py`), 9:16 safe-zone visualizer (`shorts_audit.py`), independent critic prompt (`AI-video-review-prompt.txt`), strict `> 9.00/10` scorer & SHA-256 lock (`score_review.py`) |
 | **`motion-frames-explainer` (`01–13` + cinematography + audio)** | **Always Applied** | Provides 13 complete visual/motion design systems, talking-head lighting/expression rules, and `155–185 WPM` voice + ducked music + `4.8–6.0 onsets/s` micro-SFX blueprints |
 | **`hyperframes`, `video-use`, `shot-director`, `still-to-film`, `edit`, `script-and-audio`** | **Core Video Tools** | Code-to-MP4 rendering, conversational FFmpeg editing, 22 camera moves, 2.5D depth-parallax from stills, beat scripts & loudness QA |
 | **`watch`, `rea-video`, `reverse-any-video`, `reanimate`** | **Reference & Cloning** | Inspects reference videos/URLs, breaks down shots/audio/OCR, and runs `/reanimate` frame-by-frame ditto copies or enhanced remakes |
@@ -77,12 +78,14 @@ Loads automatically on **every video/motion prompt** so plain requests (e.g. *"e
 
 | # | Skill | Files | Purpose |
 | :--- | :--- | :--- | :--- |
-| 1 | `skills/edit` | `SKILL.md` | Code-driven YouTube & reel editing from voiceover + assets (HyperFrames) |
-| 2 | `skills/script-and-audio` | `SKILL.md` | Beat scripts, word-level timing prep, pause tightening, and loudness checks |
-| 3 | `skills/motion-frames-explainer` | 18 files | SaaS UI motion explainers, `01–13` reverse-engineered reference design systems, cinematography/lighting/expression micro-details, and real-human audio/music/SFX blueprints |
-| 4 | `skills/rea-video` | 14 files | Reverse-engineer any reference video shot-by-shot (filmed, AI, 3D, 2D, code), OCR & remake plan |
-| 5 | `skills/shot-director` | 9 files | Camera movement, framing, storyboards, shot lists, and AI video cinematography |
-| 6 | `skills/still-to-film` | 29 files | Animate still images with 2.5D depth-parallax, beat-grid animatics, and film grading |
+| 1 | `skills/video-editing` | 6 files | Unified video editing, 12 creative standards, AI review prompt, frame/audio analyzer, strict `> 9.00/10` scorer, SHA-256 lock, and 16 automated tests |
+| 2 | `skills/shorts-review-kit` | 2 files | Vertical `9:16` Shorts/Reels/TikTok/micro-video QA toolkit & HUD safe-zone overlay visualizer (`shorts_audit.py`) |
+| 3 | `skills/edit` | `SKILL.md` | Code-driven YouTube & reel editing from voiceover + assets (HyperFrames) with mandatory `> 9.00/10` QA |
+| 4 | `skills/script-and-audio` | `SKILL.md` | Beat scripts, keyword/italic emphasis prep, word-level timing, pause tightening, and loudness/sync checks |
+| 5 | `skills/motion-frames-explainer` | 18 files | SaaS UI motion explainers, `01–13` reverse-engineered reference design systems, cinematography/lighting/expression micro-details, and real-human audio/music/SFX blueprints |
+| 6 | `skills/rea-video` | 14 files | Reverse-engineer any reference video shot-by-shot (filmed, AI, 3D, 2D, code), coordinate/typography measurement, OCR & remake gate |
+| 7 | `skills/shot-director` | 9 files | Camera movement, framing, storyboards, shot lists, AI video cinematography & 10-parameter review |
+| 8 | `skills/still-to-film` | 29 files | Animate still images with 2.5D depth-parallax, beat-grid animatics, film grading & SHA-256 delivery lock |
 
 ---
 
@@ -261,9 +264,13 @@ When you describe a video using normal, everyday words, the agent automatically 
 video-editing-skills/
 ├── README.md
 ├── INSTALL_PROMPT.md                  # Copy-paste instructions & checklist for AI agents
+├── docs/
+│   └── Video-editing-changes.md       # Summary of >9.00/10 gate, 10 parameters & creative craft
 ├── rules/
 │   └── video-creation-skills.md       # Always-on global video rule
 ├── skills/                            # Bundled custom/local video skills
+│   ├── video-editing/                 # Core QA gate, AI review prompt, scripts & 16 tests
+│   ├── shorts-review-kit/             # 9:16 Shorts/Reels/TikTok safe-zone audit toolkit
 │   ├── edit/
 │   ├── script-and-audio/
 │   ├── motion-frames-explainer/

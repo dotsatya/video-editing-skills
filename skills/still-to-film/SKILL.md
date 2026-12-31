@@ -43,9 +43,10 @@ one main move per shot, start/end/holds, choosing moves by feeling, time and spa
    Every shot gets something alive inside the frame. Use CG (Blender, WebGL, canvas) only where a still can't do the
    job, e.g. a ship that must fly in (`examples/blender/mothership.py`). Title cards go over a starfield
    (`scripts/make_starfield.py`), not flat black.
-7. **Render, finish, QA.**
+7. **Render, finish, mandatory `> 9.00 / 10` QA & SHA-256 Lock.**
    `npx hyperframes render` -> `python scripts/finish.py raw.mp4 final.mp4 --shot ... --fade-out ...`
-   -> `python scripts/flash_check.py final.mp4` -> contact sheet -> loudness check -> a human watches it with sound.
+   -> `python scripts/flash_check.py final.mp4` -> `python ../video-editing/scripts/analyze_video.py final.mp4 --out qa --extract-cuts`
+   -> inspect `frame_0000.png`, contact sheet, and cut frames; verify physics/contact/lighting/sharpness/safe-zone readability + audio `volumedetect`/`ebur128` -> score all applicable parameters across the **10 Mandatory Categories** via `score_review.py lock` & `verify`. **Deliver ONLY if overall score is strictly `> 9.00 / 10` (`9.01+`, zero critical errors, complete inspection, valid SHA-256 lock).** Any re-encode or grade tweak invalidates prior approval and forces full re-inspection.
 
 ## Decision points
 

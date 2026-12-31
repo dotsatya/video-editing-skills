@@ -23,13 +23,18 @@ Engine: [HyperFrames](https://github.com/heygen-com/hyperframes) (HTML → MP4, 
 4. `python tools/edit_kit/build.py videos/<name>`: read its warnings and fix them.
 5. **Beat plan first:** `python tools/edit_kit/storyboard.py videos/<name>` and show the creator `storyboard/storyboard.jpg` (one still per shot with its words). Wait for their go. Change shots they flag, rebuild, show again.
 6. Render: `cd videos/<name>/project && npx hyperframes check && npx hyperframes render . -o ../renders/<name>_v01.mp4`. Never overwrite a render: bump v02, v03.
-7. **Check the render yourself before showing it:**
+7. **Mandatory Post-Render Quality Gate (`> 9.00 / 10` — Before Showing User):**
    - Run scene detection (`ffmpeg -i <render.mp4> -vf "select='gt(scene,0.25)',showinfo" -f null -`) vs your planned cuts so no unplanned cuts slip in.
-   - Grab frames `±0.06 s` at **every** cut and source-clip edge (not just a 1 fps contact sheet) to catch OBS/pop-ups, taskbars, browser chrome, or white frames.
-   - Grab a frame on **every** boxed text, labeled diagram, and highlight/marker to verify nothing overlaps, text fits centered in its box, and every highlight sits on its exact target.
-   - Run `python tools/edit_kit/final_check.py videos/<name> videos/<name>/renders/<name>_v01.mp4` (re-transcribes the render: no sound may hide a word; prints loudness). Fix, re-render, then hand it over with what changed.
+   - Run `python ../video-editing/scripts/analyze_video.py videos/<name>/renders/<name>_v01.mp4 --out videos/<name>/qa --extract-cuts` (plus `--layout` if box coordinates were exported) and inspect `frame_0000.png`, **every** frame in `contact_sheet.jpg`, and every cut-edge frame (`±0.06s`) to catch OBS/pop-ups, taskbars, browser chrome, white flashes, or overlaps.
+   - Grab a frame on **every** boxed text, labeled diagram, and highlight/marker to verify exact pixel coordinates, zero overlaps, text fits centered in its box, mobile readability (`>= 28px` / legible at `360px`), and platform safe areas (`y <= 760` on 1080p YouTube; `9:16` safe margins for Reels/Shorts).
+   - Run `python tools/edit_kit/final_check.py videos/<name> videos/<name>/renders/<name>_v01.mp4` (re-transcribes the render: no sound may hide a word; prints loudness).
+   - Score all applicable parameters across all **10 Mandatory Categories** (`story_accuracy`, `character_consistency`, `anatomy_expressions`, `animation_motion`, `physics_realism`, `background_transitions`, `cinematography`, `visual_quality`, `typography_graphics`, `audio_quality`) via `score_review.py lock`. **Approve and deliver ONLY if overall score is strictly `> 9.00 / 10` (`9.01+`, `9.5`, `10.0`), zero critical errors, complete inspection, and `score_review.py verify` passes.** `9.00/10` or below, incomplete inspection, or any re-encode/edit after lock invalidates approval — fix, re-render (`v02`, `v03`), and repeat full inspection.
 
 ## Default rules (the creator can change any of them in brand/design.md)
+**Creative Direction, Typography & Captions**
+- Maintain a **professional, luxurious, neat, and clean** visual direction with consistent fonts, spacing, alignment, and 3-tier hierarchy.
+- Use **slightly bold typography (`600–700`) with selective *italic* emphasis** and **intentional single-accent keyword highlighting** (never rainbow clutter).
+- Use **cinematic caption entrance and exit animations** with deliberate non-linear easing (`power2/3` or springs), never abrupt unstyled snap cuts.
 **Pace and structure**
 - Something new on screen every 2-3 s. No dead time, no shot over ~4.5 s unless it's a screen recording that shows an action.
 - Show the first real result or payoff by ~0:15. Keep drawn explainer scenes short (under ~3 s) and hand over to real visuals or recordings.

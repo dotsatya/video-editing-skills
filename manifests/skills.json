@@ -2,6 +2,8 @@
   "category": "video-editing",
   "description": "Video editing, HyperFrames, Remotion, cinematography, 3D/motion, and AI video skills referenced by rules/video-creation-skills.md",
   "localSkills": [
+    "video-editing",
+    "shorts-review-kit",
     "edit",
     "script-and-audio",
     "motion-frames-explainer",

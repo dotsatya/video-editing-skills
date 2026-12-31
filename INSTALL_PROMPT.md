@@ -17,7 +17,7 @@ From the root of the cloned `video-editing-skills` repository:
 
 This automatically:
 1. Installs `rules/video-creation-skills.md` to `~/.gemini/config/rules/video-creation-skills.md` (`trigger: always_on`).
-2. Installs bundled local video skills (`edit`, `script-and-audio`, `motion-frames-explainer`, `rea-video`, `shot-director`, `still-to-film`) to `~/.gemini/config/skills/` and `~/.agents/skills/`.
+2. Installs bundled local video skills (`video-editing`, `shorts-review-kit`, `edit`, `script-and-audio`, `motion-frames-explainer`, `rea-video`, `shot-director`, `still-to-film`) to `~/.gemini/config/skills/` and `~/.agents/skills/`.
 3. Clones `https://github.com/browser-use/video-use.git` to `~/Developer/video-use` and links it into `~/.gemini/config/skills/video-use` and `~/.agents/skills/video-use`.
 4. Installs all upstream skills listed in `manifests/skills.json` globally via `npx --yes skills add <source> --skill ... -g -y`.
 5. Merges `manifests/mcp-servers.json` (`hyperframes`) into `~/.gemini/antigravity/mcp_config.json`.

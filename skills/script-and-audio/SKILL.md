@@ -25,7 +25,7 @@ Read `brand/about_me/` first so the voice, audience, and examples match the crea
 - **Explicit turns & reasons:** Use `"but"` to flip an idea (maps cleanly to `strike2` or `pick2`), `"because"` to give the reason right after a claim, and `"..."` before a reveal.
 - **Concrete examples & real numbers:** Replace abstract claims with everyday examples (*"tell it to build an e-commerce app"*) and real numbers (*"from a year, to 8 months, to 3 months"* → maps to `bars2` or `words`).
 - **Cut AI clichés:** Strip phrases like *"Here's the part nobody talks about"*, *"Let's be real"*, *"In today's world"*, *"game-changer"*, *"unlock"*, *"dive in"*, stacked one-word zingers, and em-dash asides.
-- **Mark visual cues & links:** Put website URLs next to tool names, and draft a quick `line → visual` beat table (especially for screen-recording tutorials, where the script must match the exact order of actions on screen).
+- **Mark visual cues, emphasis & links:** Put website URLs next to tool names, mark **intentional keyword highlights (`*keyword*`) and selective *italic* contrast (`_word_`)** for bold+italic animated captions, and draft a quick `line → visual` beat table (verify every fact/stat so Story & Accuracy scores > 9.0/10).
 
 ---
 
@@ -53,11 +53,15 @@ What `tighten.py` does automatically:
 - Detects silences longer than `0.30 s` (`-34 dB`) and shrinks them to `0.22 s` (with `12 ms` fade-in/out on every cut so there are no clicks).
 - If `voiceover_cadence.txt` exists with `<break time="0.5s"/>` tags, preserves those intentional dramatic pauses while tightening everything else.
 - Normalizes loudness to YouTube target (`-14 LUFS`, `-1.5 dBTP`) at `48 kHz` and outputs `voice_tight.wav` + `words_tight.json` + `cuts.json`.
-- **Optional pacing check:** Target roughly `175–190 WPM` after tightening. If the delivery is noticeably slow (under `~170 WPM`), you can gently speed it up with FFmpeg `atempo` (never past `1.10x` / `~195 WPM`, and re-run `transcribe.py` if you change speed).
+- **Optional pacing check:** Target roughly `155–185 WPM` (up to `190 WPM` for high-pace explainers) after tightening. If the delivery is noticeably slow (under `~155 WPM`), gently speed it up with FFmpeg `atempo` (never past `1.10x`, and re-run `transcribe.py` if you change speed).
 
-### 3. Verify the final mix
-After `build.py` and `hyperframes render`, run:
+### 3. Verify the final mix & mandatory `> 9.00 / 10` Audio/Story Gate
+After `build.py` and `hyperframes render` (or final render):
 ```bash
 python tools/edit_kit/final_check.py videos/<name> videos/<name>/renders/<name>_v01.mp4
+python ../video-editing/scripts/analyze_video.py videos/<name>/renders/<name>_v01.mp4 --out videos/<name>/qa
 ```
-Confirm every word is clearly heard (no SFX covering a word) and loudness sits around `-14 LUFS`.
+Confirm:
+- Every word is clearly heard (no SFX masking speech, music ducked `-14 to -18 dB` under voice).
+- Voice, music, SFX, lip/word sync, zero digital clipping (`peak <= -1.0 dBFS`), and loudness (`-11 to -18 LUFS`) pass all `Audio quality` and `Story and accuracy` checks.
+- Final render passes the mandatory **`> 9.00 / 10` 10-category gate and SHA-256 lock (`score_review.py lock` & `verify`)** before delivery. Any audio tweak invalidates previous approval and requires full re-verification.

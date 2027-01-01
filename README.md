@@ -225,21 +225,6 @@ When you invoke `/reanimate` with a reference video, screen recording, GIF, Lott
 
 When you describe a video using normal, everyday words, the agent automatically selects the matching visual systems, UI transitions, camera/lighting rules, and audio/SFX blueprints below for each scene.
 
-### Quick Prompt Cheat Sheet (Plain English → Auto-Triggered Skills & References)
-
-| Normal Words You Can Say | What Gets Triggered Automatically |
-| :--- | :--- |
-| *"Make a clean/luxury Reel or Short"*, *"edit this video"*, *"create an explainer video"* *(no character specified)* | **Reference `14 · Ink and ivory`** (all-time primary non-character reference) + **`video-editing`** + mandatory **`> 9.00/10`** frame-by-frame & SHA-256 export gate |
-| *"Make motion graphics"*, *"kinetic typography"*, *"After Effects style"*, *"Adam style"*, *"animated UI explainer"* | **Reference `15 · Ember iris`** + **`motion-frames-explainer`** + **`motionmaxxing`** *(MotionFixing)* |
-| *"Make a quiet dark technical walkthrough"* | **Reference `10 · Obsidian grid`** |
-| *"Make a cinematic product promo from my app/website"* | **`video-shotcraft`** *(ShotCraft — Remotion + 124 shot cards + Ink Press + beat sync)* |
-| *"Show what's inside these headphones / smartphone / car"*, *"exploded view"*, *"product anatomy"* | **3D Interactive Product Anatomy, Scroll & Exploded View** (`Full-bleed hero`, `Low-key lighting`, `Type in the scene`, `Depth of field`, `Scroll camera`, `Exploded view`) |
-| *"Transcribe this video"*, *"add word-by-word captions / SRT subtitles"*, *"cut pauses"* | **Whisper** (`faster-whisper` GPU transcription) + **`script-and-audio`** |
-| *"Add music to my video"*, *"add sound effects"*, *"find free SFX"*, *"sound design this clip"* | **OpenVerse** (`openverse-sfx` & `openverse` — CC0/CC-BY audio/images, `librosa` beat-grid sync, `-16 LUFS`, `credits.txt`) |
-| *"Turn this post/thread into a Reel/Short"*, *"check mobile safe zones"* | **`microblogs`** + **`shorts-review-kit`** (`9:16` HUD safe-zone audit) |
-| *"Clone this video"*, *"copy this animation"*, *"recreate this reel"* / *"`/brag`"* | **`reanimate`** + **`watch`** + **`rea-video`** + **`reverse-any-video`** / **`brag`** *(on-demand launch video from code)* |
-| *"Search real-time info"* / *"Take data from this URL"* / *"Generate AI B-roll"* | **Perplexity MCP** *(always-on)* / **Firecrawl MCP** / **Higgsfield MCP & Gemini API** |
-
 ### When You Say: *"Make it professional / SaaS demo / product walkthrough"*
 | Keyword | Description |
 | :--- | :--- |
@@ -285,8 +270,7 @@ When you describe a video using normal, everyday words, the agent automatically 
 | :--- | :--- |
 | **`/brag` (`brag`)** | **On-Demand Only:** Reads the current project's codebase directly and renders a short launch video via HyperFrames. |
 
-### `3D Interactive Product Anatomy, Scroll & Exploded View`
-Use for physical product, headphone, smartphone, car, hardware, or craft reels & explainers showing cinematic staging and internal anatomy:
+### When You Say: *"Show what's inside / product anatomy / exploded view / headphones / smartphone / car"* (`3D Interactive Product Anatomy, Scroll & Exploded View`)
 
 | Keyword | Description |
 | :--- | :--- |

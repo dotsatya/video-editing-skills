@@ -270,6 +270,18 @@ When you describe a video using normal, everyday words, the agent automatically 
 | :--- | :--- |
 | **`/brag` (`brag`)** | **On-Demand Only:** Reads the current project's codebase directly and renders a short launch video via HyperFrames. |
 
+### `3D Interactive Product Anatomy, Scroll & Exploded View`
+Use for physical product, headphone, smartphone, car, hardware, or craft reels & explainers showing cinematic staging and internal anatomy:
+
+| Keyword | Description |
+| :--- | :--- |
+| **Full-bleed hero** | Edge-to-edge full-viewport visual stage where the hero product owns the frame cleanly instead of a boxed card. |
+| **Low-key lighting** | Moody dark studio backdrop with warm directional key/rim lighting, grounded reflections, and high-contrast cream typography. |
+| **Type in the scene** | Oversized bold display typography layered **behind** the foreground hero object so the subject subtly overlaps the lower letter edges for Z-depth. |
+| **Depth of field** | Foreground near-lens blur + soft background falloff keeping the primary hero object tack-sharp while separating depth planes. |
+| **Scroll camera** | Camera/scroll push where the behind-object depth typography fades back as the hero object animates into the next beat. |
+| **Exploded view** | Scroll/timeline-driven vertical separation of the object into internal layers/parts with clean horizontal pointer lines and component labels. |
+
 ---
 
 ## 7. Repository Layout & Maintainer Workflow

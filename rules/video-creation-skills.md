@@ -83,9 +83,13 @@ Whenever the user asks to create, plan, animate, edit, analyze, or render **any 
    - Use `shorts-review-kit` (`shorts_audit.py`, `batch.py`, `sources.csv` + `faceless-shorts`) when building or auditing vertical `9:16` Shorts, Reels, TikToks, or faceless shorts for platform HUD safe zones and `360px` readability.
    - Use `video-use` (with its helpers at `~/Developer/video-use/helpers/` and bundled `skills/manim-video/SKILL.md` for mathematical/diagrammatic animations) for conversational talking-head/montage/tutorial editing, transcript-driven cutting, grading, overlay compositing, and subtitle burning.
    - Use `script-and-audio` and `edit` when starting from a topic, rough script, or creator voiceover (word-level timings, pause tightening, loudness normalization, and storyboarded code edits).
+   - **Whisper (`faster-whisper`, `openai-whisper`, `whisperx`, `whisper-cli`):** Use `faster-whisper` (GPU-accelerated speech-to-text, SRT/VTT/TTML/CSV subtitles, speaker diarization, chapter detection, YouTube/URL input) for accurate caption timestamps and transcript-driven edits.
+   - **OpenVerse (`openverse-sfx` & `openverse`):** Search 5.2M+ free CC0/CC-BY audio files and openly licensed images via `api.openverse.org`, align cuts to `librosa` kick-drum beat grids, normalize SFX one-shots, verify mixes with `ffmpeg ebur128`, and generate `credits.txt` attribution—never synthesize cheap sine-wave/noise SFX in code.
 
-4. **HyperFrames & Remotion Code-to-Video Production:**
+4. **HyperFrames, Remotion, ShotCraft & Motionmaxxing Code-to-Video Production:**
    - Read and follow `hyperframes`, `hyperframes-cli`, and `hyperframes-registry` (plus `references/types/3d.md` when 3D/generative visuals are involved). Reuse registry components before hand-building effects, transitions, charts, or overlays.
+   - Use `video-shotcraft` (**ShotCraft**) for Remotion-based cinematic product promos and web/app launch videos using 124 shot recipe cards, real page captures, Ink Press templates, and beat-synced sound design.
+   - Use `motionmaxxing` (**Motionmaxxing / MotionFixing**) for seek-safe GSAP motion-graphics films, brand stings, and kinetic-type pieces driven by measured curves (`look.py`, `lint.mjs`), while keeping `15 · Ember iris` / `14 · Ink and ivory` craft and the mandatory `> 9.00/10` SHA-256 export gate in force.
    - Use `media-use` for music, SFX, voiceover, avatars, generated media, cutouts, and audio mixing.
    - Use `figma`, `remotion-to-hyperframes`, or `slideshow` whenever the task calls for them; use global `remotion` (`@remotion/cli`) when React-based compositions are requested or fit the animation slot better.
    - **Codebase-to-Launch-Video (`brag` — On-Demand Only):** Load `brag` (`/brag`) **only** when the user explicitly asks to analyze a project's codebase and turn it into a launch/promo/brag video (e.g., *"/brag"*, *"analyze the code of this project and make a video"*). Do not trigger `brag` unless requested.

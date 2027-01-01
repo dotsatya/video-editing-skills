@@ -115,6 +115,41 @@
       "skills": [
         "brag"
       ]
+    },
+    {
+      "source": "theplasmak/faster-whisper",
+      "category": "Whisper Transcription & Subtitles (GPU-Accelerated)",
+      "skills": [
+        "faster-whisper"
+      ]
+    },
+    {
+      "source": "Vincentwei1021/video-shotcraft",
+      "category": "ShotCraft (Remotion 124 Shot Recipe Cards & Product Promos)",
+      "skills": [
+        "video-shotcraft"
+      ]
+    },
+    {
+      "source": "tejashmakwana/motionmaxxing",
+      "category": "Motionmaxxing / MotionFixing (GSAP Measured Motion Director & Critic)",
+      "skills": [
+        "motionmaxxing"
+      ]
+    },
+    {
+      "source": "varnan-tech/opendirectory",
+      "category": "OpenVerse Free CC0/CC-BY Sound Design & Beat Sync",
+      "skills": [
+        "openverse-sfx"
+      ]
+    },
+    {
+      "source": "toosean/skills",
+      "category": "OpenVerse Openly Licensed Images & Audio API Search",
+      "skills": [
+        "openverse"
+      ]
     }
   ]
 }

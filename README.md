@@ -116,6 +116,18 @@ Loads automatically on **every video/motion prompt** so plain requests (e.g. *"e
 8. **Brag (`brag`)** — *Auto-Installed (On-Demand Only — User-Triggered)*
    - **Use:** Analyzes the current project's codebase and turns it into a short, shareable launch video via HyperFrames. **Triggered only when you explicitly ask** (e.g., `/brag` or *"make a video by analyzing this project's code"*).
    - **GitHub:** https://github.com/latent-spaces/brag
+9. **Whisper (`faster-whisper`)** — *Auto-Installed*
+   - **Use:** GPU-accelerated local speech-to-text, SRT/VTT/TTML/CSV subtitles, speaker diarization, chapter detection, and YouTube/URL transcription
+   - **GitHub:** https://github.com/theplasmak/faster-whisper
+10. **ShotCraft (`video-shotcraft`)** — *Auto-Installed*
+   - **Use:** Cinematic product promo and web/app launch videos in Remotion with 124 shot recipe cards, real page captures, Ink Press template, and beat-synced sound design
+   - **GitHub:** https://github.com/Vincentwei1021/video-shotcraft
+11. **Motionmaxxing / MotionFixing (`motionmaxxing`)** — *Auto-Installed*
+   - **Use:** Seek-safe GSAP motion-graphics director & critic (`look.py`, `lint.mjs`), 4,300 measured moves, and Chrome/FFmpeg local rendering
+   - **GitHub:** https://github.com/tejashmakwana/motionmaxxing
+12. **OpenVerse (`openverse-sfx`, `openverse`)** — *Auto-Installed*
+   - **Use:** Searches 5.2M+ free CC0/CC-BY audio files & openly licensed images via `api.openverse.org`, aligns cuts to `librosa` kick-drum beat grids, masters to `-16 LUFS`, and writes `credits.txt`
+   - **GitHub:** https://github.com/varnan-tech/opendirectory · https://github.com/toosean/skills
 
 ---
 

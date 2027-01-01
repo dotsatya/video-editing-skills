@@ -244,6 +244,7 @@ When you describe a video using normal, everyday words, the agent automatically 
 | :--- | :--- |
 | **`shot-director`** | Enforces sealed camera moves (push, dolly, crane, orbit), scale references, and beat-grid pacing. |
 | **`threejs-*` & `still-to-film`** | Builds procedural 3D/WebGL scenes or 2.5D depth-parallax camera moves from still plates. |
+| **3D Rig-to-Final Pass & Motion Blur** | Validates 3D/Blender/rigged animations through **Rig → Animation → Clay → Normals → Textures → Final Render** with **light, atmospheric haze, planar reflection, and motion blur** for natural realism. |
 | **`45° Key + Warm Lamp + LED Rim`** | Applies 3-point studio lighting, shallow DoF, hook lean-in posture, and unobstructed mic placement. |
 | **Carousel depth** | Showcases feature/device slides with 3D perspective, scale, and blur depth falloff. |
 | **Velocity tilt** | Tilts device frames and UI cards dynamically with camera/motion velocity. |

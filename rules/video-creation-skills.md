@@ -100,6 +100,7 @@ Whenever the user asks to create, plan, animate, edit, analyze, or render **any 
 
 6. **3D, WebGL/WebGPU & Web Motion Skills:**
    - Use the `threejs-*` skills (`threejs-fundamentals`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-animation`, `threejs-shaders`, `threejs-postprocessing`, `threejs-textures`, `threejs-loaders`, `threejs-interaction`, `threejs-performance`, `threejs-asset-pipeline`, `threejs-react-three-fiber`) whenever 3D scenes, shaders, particles, or post-processing are part of a video.
+   - For rigged 3D/Blender character or natural-environment animations, validate in pass order (**Rig → Animation → Clay → Normals → Textures → Final Render**) with calibrated **lighting, atmospheric haze, planar reflections, and velocity motion blur** so movement and textures look grounded and natural.
    - Combine web motion skills (`animate`, `choreograph`, `motion-framer`, `gsap-*`) when building HTML/React-rendered video compositions.
    - Apply **High-Craft Video Motion & UI Transitions** in SaaS explainers, motion graphics, kinetic typography, and product demos (`HyperFrames` / `Remotion` / `motion-frames-explainer`):
      - *Motion Graphics & Kinetic Type:* **Number odometer** (rolling KPI/metric counters), **Text decode** (tech/AI title-card glyph reveals), **Checkmark draw** (SVG `stroke-dashoffset` step completions), **Dark mode wipe** (circular/diagonal light-to-dark scene reveals), **Carousel depth** (3D perspective feature showcases), **Velocity tilt** (dynamic card/device motion).
